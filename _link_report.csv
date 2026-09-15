@@ -1,19 +1,19 @@
 Wiki Page,Target,Issue
-Beacons-FAQ-360039669134.md,media/Beacons_IndoorBracket.pdf,Missing local target
-Beacons-FAQ-360039669134.md,media/Beacons_OutdoorBracket.pdf,Missing local target
-Deploying-BLE-Tags-and-Control-Tags-360039668794.md,https://docs.meridianapps.com/hc/en-us/articles/360039668874-Tag-Assets-with-the-Tags-App,Zendesk article not in export
-Get-Started-with-Asset-Tracking-360040164093.md,https://docs.meridianapps.com/hc/en-us/articles/360039668874-Tag-Assets-with-the-Tags-App,Zendesk article not in export
-Get-Started-with-Blue-Dot-Wayfinding-360040164133.md,https://docs.meridianapps.com/hc/en-us/articles/360040164213-Placemarks-Overview,Zendesk article not in export
-Get-Started-with-Blue-Dot-Wayfinding-360040164133.md,https://docs.meridianapps.com/hc/en-us/articles/360040164153-Draw-a-Route,Zendesk article not in export
-Get-Started-with-Blue-Dot-Wayfinding-360040164133.md,https://docs.meridianapps.com/hc/en-us/articles/360040539713-Get-Started-with-the-Beacons-App,Zendesk article not in export
-Get-Started-with-Blue-Dot-Wayfinding-360040164133.md,https://docs.meridianapps.com/hc/en-us/articles/360039668994-Deploy-a-Location-Beacon,Zendesk article not in export
-Get-Started-with-Blue-Dot-Wayfinding-360040164133.md,https://docs.meridianapps.com/hc/en-us/articles/360039668414-Beacons-App-Walkthrough-Modes,Zendesk article not in export
-Get-Started-with-Maps-360040164113.md,https://docs.meridianapps.com/hc/en-us/articles/360040164693-Preview-Your-App,Zendesk article not in export
-Get-Started-with-Maps-360040164113.md,https://docs.meridianapps.com/hc/en-us/articles/360040164233-Add-Placemarks-to-a-Floor,Zendesk article not in export
-Get-Started-with-Maps-360040164113.md,https://docs.meridianapps.com/hc/en-us/articles/360040164153-Draw-a-Route,Zendesk article not in export
-Get-Started-with-Meridian-360039668114.md,https://docs.meridianapps.com/hc/en-us/articles/360039668414,Zendesk article not in export
-Meridian-Campaigns-End-of-Support-Life-1500007042622.md,https://docs.meridianapps.com/hc/en-us/articles/1500006348041-Impact-of-End-of-Sale-of-Meridian-AppMaker,Zendesk article not in export
-Meridian-Editor-Release-Notes-360040164353.md,editor_newnav,Missing local target
-Meridian-PoC-Quickstart-Guide-360039639574.md,https://docs.meridianapps.com/hc/en-us/articles/360040164213-Placemarks-Overview,Zendesk article not in export
-Meridian-PoC-Quickstart-Guide-360039639574.md,https://docs.meridianapps.com/hc/en-us/articles/360040164193-Routing-Overview,Zendesk article not in export
-Using-Ekahau-for-BLE-Planning-360040138833.md,https://support.ekahau.com/hc/en-us/articles/203464130-TRAINING-All-in-One-Ekahau-Site-Survey-Training-Videos,Zendesk article not in export
+Beacons-FAQ.md,media/Beacons_IndoorBracket.pdf,Missing local target
+Beacons-FAQ.md,media/Beacons_OutdoorBracket.pdf,Missing local target
+Deploying-BLE-Tags-and-Control-Tags.md,https://docs.meridianapps.com/hc/en-us/articles/360039668874-Tag-Assets-with-the-Tags-App,Zendesk article not in export
+Get-Started-with-Asset-Tracking.md,https://docs.meridianapps.com/hc/en-us/articles/360039668874-Tag-Assets-with-the-Tags-App,Zendesk article not in export
+Get-Started-with-Blue-Dot-Wayfinding.md,https://docs.meridianapps.com/hc/en-us/articles/360040164213-Placemarks-Overview,Zendesk article not in export
+Get-Started-with-Blue-Dot-Wayfinding.md,https://docs.meridianapps.com/hc/en-us/articles/360040164153-Draw-a-Route,Zendesk article not in export
+Get-Started-with-Blue-Dot-Wayfinding.md,https://docs.meridianapps.com/hc/en-us/articles/360040539713-Get-Started-with-the-Beacons-App,Zendesk article not in export
+Get-Started-with-Blue-Dot-Wayfinding.md,https://docs.meridianapps.com/hc/en-us/articles/360039668994-Deploy-a-Location-Beacon,Zendesk article not in export
+Get-Started-with-Blue-Dot-Wayfinding.md,https://docs.meridianapps.com/hc/en-us/articles/360039668414-Beacons-App-Walkthrough-Modes,Zendesk article not in export
+Get-Started-with-Maps.md,https://docs.meridianapps.com/hc/en-us/articles/360040164693-Preview-Your-App,Zendesk article not in export
+Get-Started-with-Maps.md,https://docs.meridianapps.com/hc/en-us/articles/360040164233-Add-Placemarks-to-a-Floor,Zendesk article not in export
+Get-Started-with-Maps.md,https://docs.meridianapps.com/hc/en-us/articles/360040164153-Draw-a-Route,Zendesk article not in export
+Get-Started-with-Meridian.md,https://docs.meridianapps.com/hc/en-us/articles/360039668414,Zendesk article not in export
+Meridian-Campaigns-End-of-Support-Life.md,https://docs.meridianapps.com/hc/en-us/articles/1500006348041-Impact-of-End-of-Sale-of-Meridian-AppMaker,Zendesk article not in export
+Meridian-Editor-Release-Notes.md,editor_newnav,Missing local target
+Meridian-PoC-Quickstart-Guide.md,https://docs.meridianapps.com/hc/en-us/articles/360040164213-Placemarks-Overview,Zendesk article not in export
+Meridian-PoC-Quickstart-Guide.md,https://docs.meridianapps.com/hc/en-us/articles/360040164193-Routing-Overview,Zendesk article not in export
+Using-Ekahau-for-BLE-Planning.md,https://support.ekahau.com/hc/en-us/articles/203464130-TRAINING-All-in-One-Ekahau-Site-Survey-Training-Videos,Zendesk article not in export
