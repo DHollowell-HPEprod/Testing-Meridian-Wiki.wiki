@@ -9,7 +9,7 @@ The following legacy battery beacon hardware models are no longer supported:
 - LS-BT1USB
 - BT-AS100
 
-These hardware models can no longer be deployed as Location or Proximity beacons. If a user attempts to connect to these hardware models using the Aruba Meridian Manager app, the user will receive the following error message and will be prevented from configuring the beacon:
+These hardware models can no longer be deployed as Location or Proximity beacons. If a user attempts to connect to these hardware models using the HPE Meridian Manager app, the user will receive the following error message and will be prevented from configuring the beacon:
 
 "Deploying a BT-1 is no longer supported. BT-20 is now the only supported battery beacon hardware model."
 
