@@ -9,8 +9,8 @@ Should you have any questions, reach out to your SE or the Meridian team at <eva
 ##### **Prerequisites**
 
 - Access to the Editor
-- Download and install iOS/Android HPE Meridian Manager app ([Documentation](Beacons-Overview))
-- Download and install iOS/Android HPE Meridian Viewer app
+- Download and install iOS/Android HPE Meridian Manager app ([iOS](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239)) ([Android](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US))
+- Download and install iOS/Android HPE Meridian Viewer app ([iOS](https://apps.apple.com/us/app/hpe-meridian-viewer/id6739507321) [Android](https://play.google.com/store/apps/details?id=com.hpe.meridian.viewer&hl=en_US)
 - Create/submit a custom map for Meridian ([Documentation](Get-Started-with-Maps))
 
 ##### **Getting Started**
