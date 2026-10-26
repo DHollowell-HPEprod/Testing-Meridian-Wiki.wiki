@@ -1,4 +1,4 @@
-# Map Sheet Fragment (Android) Beta
+# Map Sheet Fragment (Android)
 
 In Android SDK 9.0, a beta version of the [MapSheetFragment](https://files.meridianapps.com/meridian-android-sdk/docs-latest/com/arubanetworks/meridian/maps/MapSheetFragment.html) has been added. This fragment extends the existing MapFragment by adding a bottom sheet that provides search capabilities along with details about map features. This takes the functionality of the Map tab in Aruba Meridian and makes it easy to embed into an application.
 
