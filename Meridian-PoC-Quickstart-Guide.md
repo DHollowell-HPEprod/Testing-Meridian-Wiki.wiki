@@ -4,13 +4,13 @@ Getting up and running with a Meridian PoC may seem like a daunting task, but th
 
 Should you have any questions, reach out to your SE or the Meridian team at <evals@meridianapps.com>
 
-*If you are not currently engaged with a Meridian PoC, but are interested in evaluating Meridian technologies, reach out to your Aruba account team directly for assistance.*
+*If you are not currently engaged with a Meridian PoC, but are interested in evaluating Meridian technologies, reach out to your HPE Networking account team directly for assistance.*
 
 ##### **Prerequisites**
 
 - Access to the Editor
-- Download and install iOS and/or Android Meridian Manager app ([Documentation](Beacons-Overview))
-- Download and install iOS and/or Android Aruba Meridian app
+- Download and install iOS/Android HPE Meridian Manager app ([Documentation](Beacons-Overview))
+- Download and install iOS/Android HPE Meridian Viewer app
 - Create/submit a custom map for Meridian ([Documentation](Get-Started-with-Maps))
 
 ##### **Getting Started**
