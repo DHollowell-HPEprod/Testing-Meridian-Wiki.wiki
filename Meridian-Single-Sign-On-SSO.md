@@ -69,12 +69,6 @@ In order to use Meridian SSO, you’ll need to have an internal database of user
 The following is a list of URLs for your OpenID Connect provider. You’ll only need the allowlisted URLs for those Meridian tools you’re planning on using. The allowlist URLs are:
 
 - Meridian Editor - https://edit.meridianapps.com/api/sso/openid-backend
-- Meridian Viewer (iOS) - com.arubanetworks.aruba-meridian://redirect_oauth
-- Meridian Viewer (Android) - com.arubanetworks.appviewer://redirect_oauth
-- Meridian Manager (iOS, Android) - com.arubanetworks.meridianmanager://redirect_oauth
-
-Meridian is in the process of migrating our mobile apps to HPE's app stores. The new apps will have new allowlist URLs. To prepare for these new apps, it is recommended that you add these URLs now, in addition to the existing 4 URLs listed above. This will ensure a seamless transition for end users of these apps.
-
 - Meridian Viewer (iOS) - com.hpe.meridian.viewer://redirect_oauth
 - Meridian Viewer (Android) - com.arubanetworks.appviewer://redirect_oauth
 - Meridian Manager (iOS, Android) - com.hpe.meridian.manager://redirect_oauth

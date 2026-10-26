@@ -1,4 +1,4 @@
 ## Documentation
 
 - [Home](Home)
-- [Article index](Home#articles)
+- [All articles](All-Articles)

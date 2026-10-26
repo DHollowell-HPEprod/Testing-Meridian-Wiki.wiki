@@ -58,4 +58,8 @@ Network centralizes all network troubleshooting reports. Overview tab contains d
 
 ### Settings
 
-Settings provides information about your Location, as well as a Web SDK code generator. The Web SDK code generator provides the basic code to initialize an app using the Web SDK. Some locations are children of existing locations. Child locations inherit data from parent locations.
+Settings provides information about your Location. Some locations are children of existing locations. Child locations inherit data from parent locations. 
+
+### Preview
+
+Web SDK code generator provides basic code to initialize an app using Web SDK

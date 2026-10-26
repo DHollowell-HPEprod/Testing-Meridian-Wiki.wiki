@@ -2,6 +2,80 @@
 
 The Meridian Editor release notes describe recent improvements, fixes, and new features for the Meridian Editor, the web-based tool used to manage Meridian-powered apps.
 
+**Oct 21, 2026 - 4.22.0 \[BE\]**
+
+- Fixed: Security hardening for SSO validation
+- Fixed: Increased HSTS security header value to 1 year
+- Fixed: Disabled Browsable API Renderer 
+- Fixed: Added authentication to Beacon Management Reset API
+
+**Oct 12, 2026 - 4.2.1 \[ATB\]**
+
+- Fixed: Additional Scope validation for Tags and Area Zones API
+- Fixed: Removed unused tokenless websocket ingestion route
+- Fixed: Added HSTS security header for Tags API
+- Fixed: Added IAP authentication for internal API route
+
+**Oct 07, 2026 - 5.7.0 \[FE\]**
+
+- Fixed: Search filter failure while using hyphen with spaces
+- Maintenance: Package Upgrades and Security Audit Updates
+
+**Oct 07, 2026 - 4.21.2 \[BE\]**
+
+- Fixed: Enhanced Content Security Policy (CSP) configurations to strengthen application security
+- Fixed: Browsable API POST form display issue
+
+**Sep 28, 2026 - 4.2.0 \[ATB\]**
+
+- Maintenance: Updated SSL Certificate for Asset Tracking endpoints
+
+**Sep 23, 2026 - 4.21.0 \[BE\]**
+
+- Maintenance: Package Upgrades and Security Audit Updates
+
+**Sep 16, 2026 - 4.20.4 \[BE\]**
+
+- Fixed: Restrict ALLOWED HOSTS to Approved Domains
+
+**Sep 08, 2026 - 1.25.0 \[WebSDK\]**
+
+- Maintenance: Package Upgrades and Security Audit Updates
+- Fixed: Google Analytics is disabled by default. To receive Meridian map events, provide an Analytics Endpoint when creating the map
+
+**Sep 07, 2026 - 4.20.2 \[BE\]**
+
+- Maintenance: Upgraded backend services to a supported Go version
+
+**Aug 13, 2026 - 4.20.1 \[BE\]**
+
+- Fixed: Implemented authentication for the Routing API
+- Fixed: Authorized users can now export reports.
+- Fixed: Applied a throttle limit of 10 requests per minute to Forgot Password, and Password Reset APIs and 60 requests per minute to login API
+- Fixed: Corrected GeoPoint values in the Locations API. 
+- Maintenance: Deprecated Telemetry API.
+- Maintenance: Deprecated proxy header support.
+
+**Aug 05, 2026 - 5.6.0 \[FE\]**
+
+- Fixed: Prevent open redirect via to query parameter on Terms and Conditions flow
+- Fixed: Secure Handling of Exposed Client-Side Keys and Dynamic Script Injection
+- Fixed: Replace Private Asset Beacons API with Location-Specific API in Frontend
+
+**June 17, 2026 - 4.19.1 \[BE\]**
+
+- Maintenance: DB client Library Migration, Package Upgrades and Security Audit Updates
+
+**May 27, 2026 - 4.1.1 \[ATB\]**
+
+- Maintenance: Package Upgrades and Security Audit Updates
+
+**May 8,2026 - 5.4.0 \[FE\]**
+
+- Improvement: Web SDK has been moved from Settings to Preview section. Added Generate Code, Copy Code, and Expand/Collapse View
+- Improvement: Save button in Placemark editor is now always visible
+- Fixed: Corrected navigation links in Dashboard and Network 
+
 **April 7,2026 - 4.18.2 \[BE - non-EU region\]**
 
 - Maintenance: Beacon Management Upgrade 

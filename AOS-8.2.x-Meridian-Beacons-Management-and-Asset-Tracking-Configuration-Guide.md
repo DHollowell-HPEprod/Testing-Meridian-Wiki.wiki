@@ -20,6 +20,10 @@ Table 1:  *Contact Support*
 
 This article assumes that the user has admin rights to configure their infrastructure according to Aruba's deployment guide using Aruba Controllers and Access Points (APs).  The user must also have admin access to an active Aruba Meridian Editor account and the required Meridian SKU are enabled for beacons management and/or asset tracking.
 
+### Limitations
+
+Meridian will only configure 1 internal APB. A 2 APB case is not supported for auto deploy
+
 ### General WLAN Configurations to Support Meridian
 
 The Aruba Wi-Fi network infrastructure is configured using an Aruba controller and APs. When you configure a controller with Meridian configuration profiles and apply them to the AP group,  it will propagate that configuration profile to all connected APs in that group.
@@ -46,7 +50,7 @@ If the access token has not been generated yet, follow the steps below to genera
 
 - Click **Generate your access token to get started**
 
-![Screen_Shot_2020-06-13_at_10.58.45_AM.png](assets/360074364554-Screen_Shot_2020_06_13_at_10.58.45_AM.png) 
+![Screen_Shot_2020-06-13_at_10.58.45_AM.png](assets/40502772467351.png) 
 
 After the access token is generated, it will be displayed in the **ACCESS TOKEN** window.  To the right of the window is a copy button that can be used to copy the value onto your clipboard for copy and paste operations.
 
@@ -80,13 +84,13 @@ It is important that you know which instance of Meridian Server your Meridian Ed
 
 The Location ID is only required when configuring IoT profile for Asset Tracking. It can be found in the Meridian Editor settings page or in the URL of your account. 
 
-![Screen_Shot_2020-06-13_at_10.56.45_AM.png](assets/360075555153-Screen_Shot_2020_06_13_at_10.56.45_AM.png)
+![Screen_Shot_2020-06-13_at_10.56.45_AM.png](assets/40502809303447.png)
 
 Or you can get it from the webpage URL after you log into your Edit account.  The syntax for the Meridian Editor URL will look like this:
 
 `https://edit.meridianapps.com/apps/<Location ID>`
 
-![Screen_Shot_2020-06-13_at_11.07.56_AM.png](assets/360075555393-Screen_Shot_2020_06_13_at_11.07.56_AM.png)
+![Screen_Shot_2020-06-13_at_11.07.56_AM.png](assets/40502809303959.png)
 
 ## Aruba Controller Configurations
 
@@ -110,26 +114,32 @@ In the samples below, an AP system profile labeled “default” will be configu
 
 You have to be in **Configure Terminal** mode to be able to configure the AP system profiles:
 
-    (host) [mynode] #configure terminal
-    Enter Configuration commands, one per line. End with CNTL/Z
+``` text
+(host) [mynode] #configure terminal
+Enter Configuration commands, one per line. End with CNTL/Z
+```
 
 ##### Create an AP system profile for the internal BLE radio
 
-    (host) [mynode] (config) #ap system-profile sample-apsp
-    (host) [mynode] (AP system profile "sample-apsp") #ble-op-mode Beaconing
-    (host) [mynode] (AP system profile "sample-apsp") #exit
-    (host) [mynode] (config) #write memory
-    Saving Configuration...
-    Configuration Saved. 
+``` text
+(host) [mynode] (config) #ap system-profile sample-apsp
+(host) [mynode] (AP system profile "sample-apsp") #ble-op-mode Beaconing
+(host) [mynode] (AP system profile "sample-apsp") #exit
+(host) [mynode] (config) #write memory
+Saving Configuration...
+Configuration Saved. 
+```
 
 ##### Apply the IoT radio profile to an AP group
 
-    (host) [mynode] (config) #ap-group sample-apg 
-    (host) [mynode] (AP group "sample-apg") #ap-system-profile sample-apsp 
-    (host) [mynode] (AP group "sample-apg") #exit 
-    (host) [mynode] (config) #write memory 
-    Saving Configuration... 
-    Configuration Saved. 
+``` text
+(host) [mynode] (config) #ap-group sample-apg 
+(host) [mynode] (AP group "sample-apg") #ap-system-profile sample-apsp 
+(host) [mynode] (AP group "sample-apg") #exit 
+(host) [mynode] (config) #write memory 
+Saving Configuration... 
+Configuration Saved. 
+```
 
 ##### Verify that the AP system profile and the AP group are configured correctly
 
@@ -171,40 +181,46 @@ On the Mobility Controller, navigate to ***Configuration \> System \> Profiles \
 
 After the changes are set and deployed, the connection to Meridian beacon server should be established.  In Meridian Editor, navigate to the Beacons Management page to make sure the status for Beacon Management is **Connected: Your Aruba network is connected to the Meridian Editor. The Editor last heard from your network a few seconds ago.**
 
-![Unknown.png](assets/360075244853-Unknown.png)
+![Unknown.png](assets/40502772473751.png)
 
 #### Option 2: Configure and set the AP system profile using CLI
 
-    (host) [mynode] #configure terminal
-    Enter Configuration commands, one per line. End with CNTL/Z
+``` text
+(host) [mynode] #configure terminal
+Enter Configuration commands, one per line. End with CNTL/Z
 
-    (host) [mynode] (config) #ap system-profile "sample-apsp"
-    (host) [mynode] (IoT Data Profile "sample-apsp") #ble-url https://edit.meridianapps.com/api/beacons/manage
-    (host) [mynode] (IoT Data Profile "sample-apsp") #ble-token <access token>
-    (host) [mynode] (config) #write memory
-    Saving Configuration...
-    Configuration Saved.
+(host) [mynode] (config) #ap system-profile "sample-apsp"
+(host) [mynode] (IoT Data Profile "sample-apsp") #ble-url https://edit.meridianapps.com/api/beacons/manage
+(host) [mynode] (IoT Data Profile "sample-apsp") #ble-token <access token>
+(host) [mynode] (config) #write memory
+Saving Configuration...
+Configuration Saved.
+```
 
 #### Check the configuration parameters
 
-    (host) [mynode] (config) #show ap system-profile sample-apsp | include BLE
+``` text
+(host) [mynode] (config) #show ap system-profile sample-apsp | include BLE
 
-    BLE Endpoint URL             https://edit.meridianapps.com/api/beacons/manage
-    BLE Auth Token               <access token>
-    BLE Operation Mode.          Beaconing
+BLE Endpoint URL             https://edit.meridianapps.com/api/beacons/manage
+BLE Auth Token               <access token>
+BLE Operation Mode.          Beaconing
+```
 
 #### Check that the AP system profile has been set
 
-    (host) [mynode] (config) #show ap system-profile
+``` text
+(host) [mynode] (config) #show ap system-profile
 
-    AP system profile List
-    ---------------------
-    Name                References   Profile Status
-    ----                ----------   --------------
-    default             1
-    sample-apsp         1
-    NoAuthApSystem      1
-    Total:3
+AP system profile List
+---------------------
+Name                References   Profile Status
+----                ----------   --------------
+default             1
+sample-apsp         1
+NoAuthApSystem      1
+Total:3
+```
 
 The “1” indicates that the AP system profile has been set. 
 
@@ -214,7 +230,7 @@ After the changes are set and deployed, you can go to Meridian Editor cloud acco
 
 In Meridian Editor, navigate to the Beacons Management page to make sure the status for Beacon Management is **Connected: Your Aruba network is connected to the Meridian Editor. The Editor last heard from your network a few seconds ago.**
 
-![Unknown.png](assets/360075244853-Unknown.png)
+![Unknown.png](assets/40502772473751.png)
 
 ### **Configure AP System Profile for Asset Tracking**
 
@@ -240,53 +256,61 @@ Meridian Asset Tracking was previously using a GeoTrust Root Certificate for SSL
 
 If you are unsure, you can search for it using the following CLI.  In this case, it did not exit, so there is not further actions to take:
 
-    (host) [mynode] #show crypto-local pki TrustedCA 
+``` text
+(host) [mynode] #show crypto-local pki TrustedCA 
 
-    Certificates
-    ------------
-    Name Original Filename Reference Count Expired
-    -------------- ----------------- --------------- -------
+Certificates
+------------
+Name Original Filename Reference Count Expired
+-------------- ----------------- --------------- -------
+```
 
 If you have installed the GeoTrust certificate mentioned, you can remove it using the following CLI:
 
-    (host) [mynode] #configure terminal 
-    Enter Configuration commands, one per line. End with CNTL/Z 
+``` text
+(host) [mynode] #configure terminal 
+Enter Configuration commands, one per line. End with CNTL/Z 
 
-    (host) [mynode] (config) #no crypto-local pki TrustedCA <GeoTrust cert name> 
+(host) [mynode] (config) #no crypto-local pki TrustedCA <GeoTrust cert name> 
+```
 
 #### Configure and set the BLE relay management server 
 
-    (host) [mynode] #configure terminal 
-    Enter Configuration commands, one per line. End with CNTL/Z
+``` text
+(host) [mynode] #configure terminal 
+Enter Configuration commands, one per line. End with CNTL/Z
 
-    (host) [mynode] (config) #ble_relay mgmt-server type ws wss://tags.meridianapps.com/streams/v1beta1/ingestion/tags/websocket
-    (host) [mynode] (config) #write memory
-    Saving Configuration...
+(host) [mynode] (config) #ble_relay mgmt-server type ws wss://tags.meridianapps.com/streams/v1beta1/ingestion/tags/websocket
+(host) [mynode] (config) #write memory
+Saving Configuration...
 
-    Partial configuration for /mm/mynode
-    ------------------------------------
-    Contents of : /flash/com/partial/2/p=sc=mynode.cfg
+Partial configuration for /mm/mynode
+------------------------------------
+Contents of : /flash/com/partial/2/p=sc=mynode.cfg
 
-    ble_relay mgmt-server type ws was://tags./meridianapps.com/streams/v1beta1/ingestion/tags/websocket
-    Configuration Saved.
+ble_relay mgmt-server type ws was://tags./meridianapps.com/streams/v1beta1/ingestion/tags/websocket
+Configuration Saved.
+```
 
 #### Verify the BLE relay status are ready
 
-    (host) [mynode] #show ble_relay dis-attr all
+``` text
+(host) [mynode] #show ble_relay dis-attr all
 
-    webSocket Connect Request        : Yes
-    WebSocket Connect Status         : Connection Established
-    Websocket Connect Established    : Yes
-    Websocket Loglevel               : 0
-    Tag Logging                      : Off
-    Websocket Address                : wss://tags.meridianapps.com/streams/v1beta1/ingestion/tags/websocket
-    Websocket Host                   : tags.meridianapps.com
-    Websocket Path                   : streams/v1beta1/ingestion/tags/websocket
-    Current Websocket Started at     : <date time>
-    Websocket Terminated at          : <date time>
-    Websocket Write Stats            : 311 (15112B)
-    Websocket Write WM               : 119B (0)
-    Websocket Read Stats             : 0 (0B)
+webSocket Connect Request        : Yes
+WebSocket Connect Status         : Connection Established
+Websocket Connect Established    : Yes
+Websocket Loglevel               : 0
+Tag Logging                      : Off
+Websocket Address                : wss://tags.meridianapps.com/streams/v1beta1/ingestion/tags/websocket
+Websocket Host                   : tags.meridianapps.com
+Websocket Path                   : streams/v1beta1/ingestion/tags/websocket
+Current Websocket Started at     : <date time>
+Websocket Terminated at          : <date time>
+Websocket Write Stats            : 311 (15112B)
+Websocket Write WM               : 119B (0)
+Websocket Read Stats             : 0 (0B)
+```
 
 At least one deployed asset tag will need to be in range of a configured AP before the AP will initiate the WSS connection.
 

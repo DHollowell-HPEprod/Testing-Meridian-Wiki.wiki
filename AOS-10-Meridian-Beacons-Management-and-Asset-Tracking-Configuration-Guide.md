@@ -13,9 +13,12 @@ This article assumes that -
 - The user has admin access to an active Meridian Editor account for managing location-based services.
 - The required Meridian SKU is activated for beacon management and/or asset tracking.
 - The HPE Aruba Networking Access Points (APs) from the following series are being used: AP-30x, AP-31x, AP-36x, AP-37x, AP-5xx, AP-6xx series APs.
-- The APs are operated on AOS  10.5.1.0 or a later version for compatibility with Meridian services.
+- The APs are operated on **AOS 10.5.1.0 or a later** version for compatibility with Meridian services.
 
-Note: AP-32x, AP-33x, AP-34x, and AP-387 series APs are not supported as they are parked on AOS version 10.4.x. \
+#### Limitations
+
+- Meridian will only configure 1 internal APB. 2 APB case is not supported for auto deploy
+- AP-32x, AP-33x, AP-34x, and AP-387 series APs are not supported as they are parked on AOS version 10.4.x and can't be upgraded to AOS 10.5.1.0 or later
 
 ## Meridian Editor Components
 
@@ -216,5 +219,5 @@ This configuration guide provides the fundamental components necessary to config
 Contacting Support
 
 Main Site - [meridianapps.com](https://meridianapps.com/ "https://meridianapps.com/")\
-Meridian Support email id - support@meridianapps.com\
+Meridian Support email - developers@meridianapps.com\
 Airheads Social Forum and Knowledge Base - [community.arubanetworks.com](https://community.arubanetworks.com/ "https://community.arubanetworks.com/")

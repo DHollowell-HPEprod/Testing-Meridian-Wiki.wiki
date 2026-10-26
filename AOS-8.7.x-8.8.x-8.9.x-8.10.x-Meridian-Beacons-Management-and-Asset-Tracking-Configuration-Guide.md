@@ -10,6 +10,10 @@ This guide describes the setup and configurations required for supporting Meridi
 
 This article assumes that the user has admin rights to configure their infrastructure according to Aruba's deployment guide using Aruba Controllers and Access Points (APs).  The user must also have admin access to an active Aruba Meridian Editor account and the required Meridian SKU is enabled for beacon management and/or asset tracking.
 
+### Limitations
+
+Meridian will only configure 1 internal APB. A 2 APB case is not supported for auto deploy
+
 ### General WLAN Configurations to Support Meridian
 
 The Aruba Wi-Fi network infrastructure is configured using an Aruba controller and APs. When you configure a controller with Meridian configuration profiles and apply them to the AP group,  it will propagate that configuration profile to all connected APs in that group.
@@ -104,7 +108,7 @@ After you are done, remember to **Submit** the changes, then **Deploy changes** 
 
 ![Screen_Shot_2022-03-10_at_5.46.59_PM.png](assets/4693400895255.png)
 
-Now apply this radio profile to the proper AP group by navigating to **Configuration \> AP Groups \> \<*ap-group\>*** and set the **IoT internal radio profile**. 
+Now apply this radio profile to the proper AP group by navigating to **Configuration \> AP Groups \> \<*****ap-group\>*** and set the **IoT internal radio profile**. 
 
 ![Screen_Shot_2022-03-10_at_6.01.39_PM.png](assets/4693599273623.png)
 
@@ -118,7 +122,7 @@ After the BLE radio has been enabled on the AP, you are ready to configure the I
 
 Before configuring the profile, you must first add the following certificate to the Managed Device.
 
-1.  Root CA: ** GTS Root R1**
+1.  Root CA:  **GTS Root R1**
 
 This certificate is available from [https://pki.goog/repository/](https://pki.goog/repository/).  Find the proper certificates, download the Certificate (PEM) format and add it to your Certificates library.  
 
@@ -146,26 +150,28 @@ Initially the **TransportContext** will show **Null Context -- Waiting Data. . .
 
 Give it a couple of minutes and the check again and you should expect the **TransportContext** to show **Ready**\
 
-    (host) *[mynode] #show ble_relay iot-profile
+``` text
+(host) *[mynode] #show ble_relay iot-profile
 
-    ConfigID : 1
-    ---------------------------Profile[Beacons Management]---------------------------
-    serverURL             : https://edit.meridianapps.com/api/beacons/manage
-    serverType            : Meridian Beacon Management
-    deviceClassFilter     : Aruba Beacons
-    reportingInterval     : 600 second
-    accessToken.          : <access token>
-    rssiReporting.        : Average
-    environmentType.      : office
-    include_ap_group      : group-1
+ConfigID : 1
+---------------------------Profile[Beacons Management]---------------------------
+serverURL             : https://edit.meridianapps.com/api/beacons/manage
+serverType            : Meridian Beacon Management
+deviceClassFilter     : Aruba Beacons
+reportingInterval     : 600 second
+accessToken.          : <access token>
+rssiReporting.        : Average
+environmentType.      : office
+include_ap_group      : group-1
 
-    Server Connection State
-    --------------------------
-    TransportContext      : Ready
-    Last Data Update.     : <date time>
-    Last Send Time        : <date time> 
-    Last Receive Time.    : <date time>
-    TransType             : Https
+Server Connection State
+--------------------------
+TransportContext      : Ready
+Last Data Update.     : <date time>
+Last Send Time        : <date time> 
+Last Receive Time.    : <date time>
+TransType             : Https
+```
 
 Another place to check the transport stream is to navigate to **Managed Networks \> IoT \> Dashboard \> IoT** and you should see the meridian beacons transport stream up.
 
@@ -206,22 +212,23 @@ Meridian Asset Tracking was previously using a GeoTrust Root Certificate for SSL
 
 If you are unsure, you can search for it using the following CLI.  In this case, it did not exit, so there is not further actions to take:
 
-    (host) [mynode] #show crypto-local pki TrustedCA 
+``` text
+(host) [mynode] #show crypto-local pki TrustedCA 
 
-    Certificates
-    ------------
-    Name Original Filename Reference Count Expired
-    -------------- ----------------- --------------- -------
+Certificates
+------------
+Name Original Filename Reference Count Expired
+-------------- ----------------- --------------- -------
+```
 
 If you have installed the GeoTrust certificate mentioned, you can remove it using the following CLI:
 
-    (host) [mynode] #configure terminal 
-    Enter Configuration commands, one per line. End with CNTL/Z 
+``` text
+(host) [mynode] #configure terminal 
+Enter Configuration commands, one per line. End with CNTL/Z 
 
-    (host) [mynode] (config) #no crypto-local pki TrustedCA <GeoTrust cert name> 
-
-###  
-
+(host) [mynode] (config) #no crypto-local pki TrustedCA <GeoTrust cert name> 
+``` ###
 ### Configure and Set the IoT Transport Profile for Beacons Management
 
 Similar to configuring the Beacons Management transport profile, navigate to **Managed Network \> Configuration \> IoT \> IoT Transports.  **On this page, click the add (+) button and enter the following:
@@ -235,15 +242,15 @@ Similar to configuring the Beacons Management transport profile, navigate to **M
 
 Scroll to the bottom of the page and select the **AP Groups**.\
 \
-**Make sure that the "Reporting Interval" is set to 5 seconds.\**
-While configuring the Beacons Management transport profile, navigate to Managed Network \> Configuration \> IoT \> IoT Transports.**\
-![](assets/18868169903127.png)**
+**Make sure that the "Reporting Interval" is set to 5 seconds.**\
+While configuring the Beacons Management transport profile, navigate to Managed Network \> Configuration \> IoT \> IoT Transports.\
+**![](assets/18868169903127.png)**
 
 Click **Submit** the Changes and **Apply Changes**.  This should start to establish a connection to Meridian.
 
 #### Verify IoT Configurations are set.
 
-```
+``` text
 (host) [mynode] #show iot transportProfile
 
 IoT Data Profile List
@@ -260,26 +267,28 @@ The “1” indicates that the IoT transport context profile has been set.
 
 **Verify IoT Transport Profile for Asset Tracking is connected to the Meridian server.**
 
-    (Aruba9004) [mynode] #show ble_relay iot-profile
-    ConfigID : 4
-    ---------------------------Profile[Assetmgmt1]---------------------------
-    serverURL                     : https://tags.meridianapps.com/api/v1beta1/streams/ingestion.start
-    serverType                    : Meridian Asset Tracking
-    deviceClassFilter             : Aruba Tags
-    reportingInterval             : 5 second
-    authentication-mode           : none
-    accessToken                   : <AccessToken>
-    clientID                      : <Location ID>
-    rssiReporting                 : Average
-    environmentType               : office
-    include_ap_group              : TestGroup
+``` text
+(Aruba9004) [mynode] #show ble_relay iot-profile
+ConfigID : 4
+---------------------------Profile[Assetmgmt1]---------------------------
+serverURL                     : https://tags.meridianapps.com/api/v1beta1/streams/ingestion.start
+serverType                    : Meridian Asset Tracking
+deviceClassFilter             : Aruba Tags
+reportingInterval             : 5 second
+authentication-mode           : none
+accessToken                   : <AccessToken>
+clientID                      : <Location ID>
+rssiReporting                 : Average
+environmentType               : office
+include_ap_group              : TestGroup
 
-    Server Connection State
-    --------------------------
-    TransportContext              : Connection Established 
-    Last Data Update              : <Date> 
-    Last Send Time                : <Time> 
-    TransType                     : Websocket
+Server Connection State
+--------------------------
+TransportContext              : Connection Established 
+Last Data Update              : <Date> 
+Last Send Time                : <Time> 
+TransType                     : Websocket
+```
 
 ** **
 
