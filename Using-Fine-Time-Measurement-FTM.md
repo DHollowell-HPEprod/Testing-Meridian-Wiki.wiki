@@ -1,4 +1,4 @@
-# Using Fine Time Measurement (FTM) Beta
+# Using Fine Time Measurement (FTM)
 
 In Meridian Android SDK version 9.3.0, Meridian enhanced the wayfinding feature by adding Wifi based location to bolster the Aruba Open Location initiative.  This technology is known by several names, such as 802.11MC, or Fine Time Measurement (FTM), or Round Trip Timing (RTT).  The fundamental concept is that the phone sends a message to the Access Point (AP), which then responds with the time it took to process the request. Using this data, the mobile device computes its distance from the AP. When three or more APs are involved in the process, Meridian uses trilateration to determine the mobile device's precise location. To learn more about FTM, you can refer to this [overview article](https://developer.android.com/guide/topics/connectivity/wifi-rtt) by Google.
 
