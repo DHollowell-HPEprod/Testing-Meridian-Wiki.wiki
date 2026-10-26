@@ -20,7 +20,7 @@ Meridian SSO uses OpenID Connect with an *OAuth 2.0 Authorization Code Grant Typ
 
 ### Who Needs to Be Involved
 
-If you’d like to implement Meridian SSO, please contact your Meridian Customer Success Manager and Aruba Account Manager. They’ll facilitate the Meridian side of the SSO configuration.
+If you’d like to implement Meridian SSO, please contact your Meridian Customer Success Manager and Account Manager. They’ll facilitate the Meridian side of the SSO configuration.
 
 For locations with a Meridian-powered app in production, Meridian recommends validating the SSO functionality in a test Meridian environment before implementing to your production app.
 
@@ -46,7 +46,7 @@ You’ll need to provide Meridian with the following information from your OpenI
 
 - **Domain** - The email domain of users who will log in with SSO.
 - **Web Client ID** and **Web Client Secret** - These are used to connect to the Meridian Editor.
-- **Mobile Client ID** - This is used to connect to Meridian mobile applications (Aruba Meridian or Meridian Manager).
+- **Mobile Client ID** - This is used to connect to Meridian mobile applications (HPE Meridian Viewer or HPE Meridian Manager apps).
 - **Auth Endpoint** - The SSO endpoint URL used for authentication.
 - **Token Endpoint** - The SSO endpoint URL used for the Meridian token.
 - **User Endpoint** - The SSO endpoint URL to retrieve user information from the SSO user database.
