@@ -1,6 +1,6 @@
 # iOS Meridian Manager Release Notes
 
-The Meridian Manager App release notes describe recent improvements, fixes, and new features for the Aruba Meridian Manager app, the tool used to deploy, debug and maintain Aruba Beacons and Tags.
+The Meridian Manager App release notes describe recent improvements, fixes, and new features for the HPE Meridian Manager app, the tool used to deploy, debug and maintain Beacons and Tags.
 
 ### Meridian Manager (iOS)
 
