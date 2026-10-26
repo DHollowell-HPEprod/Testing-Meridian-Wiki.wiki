@@ -16,4 +16,4 @@ This change also applies to API usage outside of the SDK. If you use the Locatio
 
 ### Users Created Before 8.3
 
-LSUs created before 8.3, or without an *owner_location*, will not be deleted when the Aruba Customer account that created them is deleted or expires. As such, Aruba Meridian will begin deleting these users starting July 1st, 2023. However, we understand that it takes time to upgrade SDKs and modify API usage we'll start with users created prior to 2022 (18 months), so you'll have lots of time to make your changes.
+LSUs created before 8.3, or without an *owner_location*, will not be deleted when the HPE Meridian Customer account that created them is deleted or expires. As such, HPE Meridian Meridian will begin deleting these users starting July 1st, 2023. However, we understand that it takes time to upgrade SDKs and modify API usage we'll start with users created prior to 2022 (18 months), so you'll have lots of time to make your changes.
