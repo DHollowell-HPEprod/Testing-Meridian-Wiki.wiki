@@ -2,13 +2,13 @@
 
 ### Summary
 
-In an effort to be compliant with various privacy laws, Aruba Meridian is making changes to how we handle Location Sharing User (LSU) data. We strongly recommend upgrading to SDK 8.3 or newer.
+In an effort to be compliant with various privacy laws, Meridian is making changes to how we handle Location Sharing User (LSU) data. We strongly recommend upgrading to SDK 8.3 or newer.
 
 ### SDK
 
-Prior to SDK 8.3, LSUs were not associated with Aruba Customer accounts. As such, when an Aruba Customer's account was deleted or expired, LSU data persisted until the user explicitly deleted their data, but this option was dependent on the SDK implementation, so the user's data privacy was not guaranteed.
+Prior to SDK 8.3, LSUs were not associated with HPE Meridian Customer accounts. As such, when an HPE Meridian Customer's account was deleted or expired, LSU data persisted until the user explicitly deleted their data, but this option was dependent on the SDK implementation, so the user's data privacy was not guaranteed.
 
-With the introduction of SDK 8.3, LSUs are now associated with the Aruba Customer when they are created. When that Aruba Customer account is deleted or expires, its LSU data is also deleted. This process is automatic, so the only change required is to upgrade to SDK 8.3 or newer.
+With the introduction of SDK 8.3, LSUs are now associated with the HPE Meridian Customer when they are created. When that HPE Meridian Customer account is deleted or expires, its LSU data is also deleted. This process is automatic, so the only change required is to upgrade to SDK 8.3 or newer.
 
 ### API
 
