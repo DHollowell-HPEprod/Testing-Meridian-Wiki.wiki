@@ -1,6 +1,6 @@
 # Meridian PoC Evaluation Framework
 
-This document is intended to provide HPE Aruba account teams with an evaluation framework to support mobile engagement use cases. The following list comprises many of the "out of the box" use cases and success criteria. Not all use cases are expected to be used for every POC. Instead, HPE Aruba account teams should choose from the list below and then employ use cases where it makes sense.
+This document is intended to provide HPE Networking account teams with an evaluation framework to support mobile engagement use cases. The following list comprises many of the "out of the box" use cases and success criteria. Not all use cases are expected to be used for every POC. Instead, HPE Networking account teams should choose from the list below and then employ use cases where it makes sense.
 
 **Deployment Use Cases and Success Criteria: **
 
@@ -25,7 +25,7 @@ This document is intended to provide HPE Aruba account teams with an evaluation 
 *Security*
 
 - Ability to secure traffic to and from the Meridian Editor (Maps, Placemarks, etc.) via HTTPS and requiring a valid Meridian account
-- Ability to secure Aruba Controller communication to Meridian Editor using HTTPS on port 443, and using TLS 1.2
+- Ability to secure Controller communication to Meridian Editor using HTTPS on port 443, and using TLS 1.2
 - Option to secure Meridian APIs for a Customer account
 
 *Asset Tracking*
@@ -39,7 +39,7 @@ This document is intended to provide HPE Aruba account teams with an evaluation 
 
 **Typical Meridian PoC Action Items and Milestones: **
 
-Co-led by primary customer lead(s) and HPE Aruba account team. Remember to check our [PoC Quick Start Guide](Meridian-PoC-Quickstart-Guide) for helpful articles on many of these activities. In addition, HPE Aruba account leads can reach out to a local Aruba Meridian Virtual Team member to request support.
+Co-led by primary customer lead(s) and HPE Networking account team. Remember to check our [PoC Quick Start Guide](Meridian-PoC-Quickstart-Guide) for helpful articles on many of these activities. In addition, HPE Networking account leads can reach out to a local Meridian Virtual Team member to request support.
 
 *Expected activities within first 30 days:*
 
@@ -48,9 +48,9 @@ Co-led by primary customer lead(s) and HPE Aruba account team. Remember to check
 - Add routing to map(s)
 - Deploy beacons (Aruba AP-embedded and/or battery-powered) in PoC test area
 - Deploy Tags to the environment (is applicable)
-- Use Aruba Meridian to quickly demo content or integrate the SDK into existing app.
+- Use HPE Meridian Viewer to quickly demo content or integrate the SDK into existing app.
 - Set-up and test beacon management (if applicable)
-- Customer testing, with support of HPE Aruba SE as needed
+- Customer testing, with support of HPE Networking SE as needed
 
 *Expected activities from days 31 through 60:*
 
