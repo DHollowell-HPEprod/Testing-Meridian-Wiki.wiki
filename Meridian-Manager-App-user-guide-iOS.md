@@ -1,6 +1,6 @@
 # Meridian Manager App user guide (iOS)
 
-User guide for Aruba Meridian Manager app (iOS version)
+User guide for HPE Meridian Manager app (iOS version)
 
 ### Overview
 
