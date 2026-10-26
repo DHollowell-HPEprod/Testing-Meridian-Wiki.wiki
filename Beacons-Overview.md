@@ -37,9 +37,6 @@ Once Beacons have been physically deployed throughout a location, you can use th
 ###  
 
 ### Meridian Manager app
-
-![](assets/360052628754.png)
-
 [HPE Meridian Manager](Meridian-Manager-App-user-guide-iOS) app is available for download on the Apple App Store and Android Play store. The app combined with the Editor’s Beacons Management feature, will give you greater control over your deployed Beacons.
 
 
