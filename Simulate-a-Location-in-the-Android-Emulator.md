@@ -20,9 +20,9 @@ Click anywhere on the map, and press **Shift+L**. A dialog will appear with the 
 
 ![](assets/360053536893-location_simulator_003.png)
 
-### Simulate a Location in Android Aruba Meridian
+### Simulate a Location in Android HPE Meridian Viewer
 
-In addition to simulating a blue dot in the Android Emulator, you can also do this in the Android Aruba Meridian application after adding the simulated pink dot in the Editor.  Just enable "Use Simulated Location" in the About screen.
+In addition to simulating a blue dot in the Android Emulator, you can also do this in the Android HPE Meridian Viewer application after adding the simulated pink dot in the Editor.  Just enable "Use Simulated Location" in the About screen.
 
 ### Simulate a Location on an Android Device
 
