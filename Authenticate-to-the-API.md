@@ -8,7 +8,7 @@ There are a few Location Sharing APIs that support Basic authentication as well,
 
 Complete these steps to get a token to authenticate to the Meridian API.
 
-> You’ll generate application tokens on the Locations list page. If you’re looking at a specific location, click the Aruba Meridian logo in the top left corner to return to the Locations list page.
+> You’ll generate application tokens on the Locations list page. If you’re looking at a specific location, click the Meridian logo in the top left corner to return to the Locations list page.
 
 1.  Once you’ve logged in to the Editor, click the **Application Tokens** tab.
 2.  Click **Add +**.
