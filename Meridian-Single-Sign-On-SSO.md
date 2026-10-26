@@ -1,9 +1,5 @@
 # Meridian Single Sign-On (SSO)
 
-### WARNING: Meridian will be migrating our apps from the Aruba Networks app stores to the HPE app stores on **February 12th**. Due to Apple policy, we are required to remove our existing apps before we can publish the new apps. This will likely cause our apps to be unavailable in either app store for potentially several days. Apps already installed on devices will be unaffected. After the transition, the old apps will present users with message informing them of the migration and a link to install the new apps.
-
-### **Most importantly**, because the new apps will have new app bundle IDs, customer who use SSO to access these apps will not be able to access the new apps until they add the new URLs to their SSO configurations. Access to the Editor is unaffected. See the "Meridian URL Allowlist" section below for details.
-
 Meridian single sign-on (SSO) provides an alternative login process for the Meridian Editor and the Meridian Manager app.
 
 With SSO, your user data will remain internal to your organization.
