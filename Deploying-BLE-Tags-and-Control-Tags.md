@@ -26,7 +26,7 @@ The main tags view options on the Meridian Manager app are:
 
 ### Step 1. Adding the BLE Tag for Tracking
 
-To add BLE tags for tracking, make sure the Bluetooth device on the mobile device is enabled.  The Meridian Manager app uses the Bluetooth signal from the BLE tag to identify the tag you are adding to the location.  More in-depth description about tagging assets using the Meridian Manager app can be found [here](https://docs.meridianapps.com/hc/en-us/articles/360039668874-Tag-Assets-with-the-Tags-App).
+To add BLE tags for tracking, make sure the Bluetooth device on the mobile device is enabled.  The Meridian Manager app uses the Bluetooth signal from the BLE tag to identify the tag you are adding to the location.  More in-depth description about tagging assets using the Meridian Manager app can be found [here](Tag-Management-with-the-Meridian-Manager-App-iOS).
 
 - **Launch Meridian Manager App.**  Launch the Meridian Manager app and use the same username and password that is used to access Meridian Editor.
 - **Turn on BLE Tag. ** To turn on the tag, flip the tag to the backside and rotate the dial clockwise from O to l.  The BLE Tag ships turned off by default, so it must be turned on for the Tags to start broadcasting and allow the mobile app to find it.   
@@ -67,9 +67,9 @@ To view the tag in Meridian Editor, log in to your Editor account and navigate t
 
 ![tag_in_editor.png](assets/360079323733.png)
 
-In Meridian Editor, you will only be able to view one tag at a time.  There is no option to filter or show all tags at the same time.  Additional viewing features can be done using the [Developers WebSDK or Asset Tracking APIs.](https://docs.meridianapps.com/hc/en-us/categories/360002761313)
+In Meridian Editor, you will only be able to view one tag at a time.  There is no option to filter or show all tags at the same time.  Additional viewing features can be done using the [Developers WebSDK or Asset Tracking APIs.](Home#apis)
 
-If the tags are not displayed on the map, please review the appropriate [configuration guides](https://docs.meridianapps.com/hc/en-us/sections/360006480194-Configure-Aruba-Hardware) to make sure that the infrastructure is communicating with Meridian server.
+If the tags are not displayed on the map, please review the appropriate [configuration guides](Home#beacons-management-and-access-point-configuration) to make sure that the infrastructure is communicating with Meridian server.
 
 ## Deploying a Control Tag
 

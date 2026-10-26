@@ -15,7 +15,7 @@ Should you have any questions, reach out to your SE or the Meridian team at <eva
 
 ##### **Getting Started**
 
-- Add placemarks to your map ([Documentation](https://docs.meridianapps.com/hc/en-us/articles/360040164213-Placemarks-Overview))
-- Add routing to your map ([Documentation](https://docs.meridianapps.com/hc/en-us/articles/360040164193-Routing-Overview))
+- Add placemarks to your map ([Documentation](Map-Editor-Placemarks))
+- Add routing to your map ([Documentation](Map-Editor-Routing))
 - Deploy beacons in PoC test area ([Documentation](Beacons-Overview))
 - Set-up and test beacon management ([Documentation](Remote-Beacons-Management))

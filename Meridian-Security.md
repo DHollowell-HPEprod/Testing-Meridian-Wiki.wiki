@@ -80,7 +80,7 @@ The API’s security relies on obscurity. The location ID a long numeric string 
 
 > If this level of security isn’t acceptable, a Meridian admin can force the API for your location to require token authentication. If you’d like to enable this, please [contact Meridian](mailto://developers@meridianapps.com).
 
-> For more information about token authentication, please see this article on [Token Authentication](https://docs.meridianapps.com/article/771-token-authentication).
+> For more information about token authentication, please see this article on [Token Authentication](Authenticate-to-the-API).
 
 ### Meridian Cloud-Based Infrastructure
 

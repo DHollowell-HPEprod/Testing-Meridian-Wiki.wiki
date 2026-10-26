@@ -38,7 +38,7 @@ The high-level tasks to complete are;\
 
 To enable APB Auto-Deploy, Beacons Management needs to be enabled for your location.
 
-Please go to [Configure Beacon Management and Asset Tracking](https://docs.meridianapps.com/hc/en-us/sections/360006480194) for more information on how to do this for your particular Instant/AOS rev.
+Please go to [Configure Beacon Management and Asset Tracking](Home#beacons-management-and-access-point-configuration) for more information on how to do this for your particular Instant/AOS rev.
 
 After Beacons Management is configured, the infrastructure will send Meridian the list of known AP Beacons to Meridian, and will populate the Beacons list.\
 \

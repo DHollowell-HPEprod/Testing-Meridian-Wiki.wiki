@@ -38,4 +38,4 @@ Currently, APs that have integrated BLE are:
 - [HPE Networking 7000 & 9000 series controllers](https://www.arubanetworks.com/products/wireless/gateways-and-controllers/)
 - [Aruba Controller Virtual Appliance](https://www.arubanetworks.com/products/wireless/gateways-and-controllers/virtual-appliance/)
 
-To know how to configure Meridian on these platforms, [refer this documentation](https://docs.meridianapps.com/hc/en-us/sections/360006480194-Configure-Aruba-Hardware).
+To know how to configure Meridian on these platforms, [refer this documentation](Home#beacons-management-and-access-point-configuration).

@@ -307,6 +307,6 @@ Table 1:  *Contact Support*
 
 |  |  |
 |----|----|
-| Main Site | [docs.meridianapps.com](https://docs.meridianapps.com/ "https://meridianapps.com/") |
+| Main Site | [Meridian Documentation](Home) |
 | Meridian Support | [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com") |
 | Airheads Social Forum and Knowledge Base | [community.arubanetworks.com](https://community.arubanetworks.com/ "https://community.arubanetworks.com/") |

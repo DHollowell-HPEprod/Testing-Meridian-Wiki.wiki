@@ -21,13 +21,13 @@ If you’re lacking one of the prerequisites, [please contact Meridian for help]
 
 Once the Meridian maps team has created one or more of the maps for your location, make sure to review it in the Editor and set the map’s Anchor Points to ensure accurate asset tracking.
 
-Read about how to [Set the Map’s Scale and Orientation](https://docs.meridianapps.com/article/678-set-the-maps-scale-and-orientation).
+Read about how to [Set the Map’s Scale and Orientation](Set-the-Map-s-Scale-and-Orientation).
 
 ### 2. Configure Your HPE Aruba Networking Hardware for Asset Tracking
 
 In order to track assets with Meridian and BLE Tags, you’ll need to configure your HPE Aruba networking hardware.
 
-- Go here to [find out how to configure your specific HPE Aruba networking hardware for asset tracking](https://docs.meridianapps.com/hc/en-us/sections/360006480194).
+- Go here to [find out how to configure your specific HPE Aruba networking hardware for asset tracking](Home#beacons-management-and-access-point-configuration).
 
 ### 3. Identify the Types of Assets You’d Like to Track
 
@@ -47,7 +47,7 @@ Once you’ve identified assets you’d like to track and added some Tag Labels,
 
 > Unlike Beacons, Tags don’t need to be deployed to a location, but you will need to identify a specific BLE Tag before attaching it to an asset so that you can add relevant metadata to the Tag.
 
-- Go here to read about how to [Tag Assets with the Meridian Manager App](https://docs.meridianapps.com/hc/en-us/articles/360039668874-Tag-Assets-with-the-Tags-App). 
+- Go here to read about how to [Tag Assets with the Meridian Manager App](Tag-Management-with-the-Meridian-Manager-App-iOS). 
 
 ### 6. Use Control Tags to Improve Location Accuracy
 

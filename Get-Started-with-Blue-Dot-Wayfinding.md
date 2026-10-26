@@ -19,7 +19,7 @@ If you’re lacking one of the prerequisites, [please contact Meridian for help]
 
 Once the Meridian maps team has created one or more of the maps for your location, make sure to review it in the Editor and set the map’s Anchor Points to ensure accurate routing.
 
-Read about how to [Set the Map’s Scale and Orientation](https://docs.meridianapps.com/article/678-set-the-maps-scale-and-orientation).
+Read about how to [Set the Map’s Scale and Orientation](Set-the-Map-s-Scale-and-Orientation).
 
 ### 2. Locate Points of Interest (Placemarks) in Your Mapped Location
 
@@ -29,7 +29,7 @@ Your placemarks (or points of interest) will be the places most relevant to the 
 
 > You can always add, edit, or remove placemarks from your floors.
 
-- Read the [Placemarks Overview](https://docs.meridianapps.com/hc/en-us/articles/360040164213-Placemarks-Overview).
+- Read the [Placemarks Overview](Map-Editor-Placemarks).
 
 ### 3. Add Placemarks in the Editor
 
@@ -37,7 +37,7 @@ Your placemarks (or points of interest) will be the places most relevant to the 
 
 Once you’ve identified placemarks in your location, use the Meridian Editor to add them to your floors.
 
-Read about how to [Add Placemarks to a Floor](https://docs.meridianapps.com/article/682-add-placemarks-to-a-map).
+Read about how to [Add Placemarks to a Floor](Map-Editor-Placemarks).
 
 ### 4. Walk Between Placemarks to Develop Routes
 
@@ -51,7 +51,7 @@ You may not need to do this if the map routes are self-evident.
 
 Once you’ve started to identify common routes throughout your space, use the Meridian Editor to draw routes on your floor.
 
-Read about how to [Draw a Route](https://docs.meridianapps.com/hc/en-us/articles/360040164153-Draw-a-Route).
+Read about how to [Draw a Route](Map-Editor-Routing).
 
 ### 6. Locate Access Point Beacons (APBs)
 
@@ -59,7 +59,7 @@ Read about how to [Draw a Route](https://docs.meridianapps.com/hc/en-us/articles
 
 If you’re using HPE Aruba Networking Access Points with built-in Beacons (APBs) and controllers, those APBs can be automatically deployed. Once that’s done, you’ll want to use the Meridian Manager app to locate them. Once you know where the APBs are, you’ll know where you’ll need to supplement them with battery-powered Beacons.
 
-- Read about [Configuring Access Point Beacons Remotely](https://docs.meridianapps.com/article/621-apb-autodeploy). (You can also deploy APBs using the Meridian Manager app.)
+- Read about [Configuring Access Point Beacons Remotely](Configuring-Access-Point-Beacons-Remotely). (You can also deploy APBs using the Meridian Manager app.)
 
 ### 7. Deploy Battery-powered Beacons
 
@@ -67,8 +67,8 @@ If you’re using HPE Aruba Networking Access Points with built-in Beacons (APBs
 
 Use the Meridian Manager app to deploy Beacons to your location.
 
-- Read about how to [Get Started with the Meridian Manager App](https://docs.meridianapps.com/hc/en-us/articles/360040539713-Get-Started-with-the-Beacons-App).
-- Read about how to [Deploy a Location Beacon](https://docs.meridianapps.com/hc/en-us/articles/360039668994-Deploy-a-Location-Beacon).
+- Read about how to [Get Started with the Meridian Manager App](Meridian-Manager-App-user-guide-iOS).
+- Read about how to [Deploy a Location Beacon](Deploying-Beacons-using-Meridian-Manager-App-iOS).
 
 ### 8. Walkthrough the Route with the Meridian Manager App
 
@@ -76,4 +76,4 @@ Use the Meridian Manager app to deploy Beacons to your location.
 
 Once you’ve deployed Beacons to your location, you can use the Meridian Manager app to finetune the effectiveness of your Location Beacons.
 
-- Read about how to use the [Meridian Manager App Walkthrough Modes](https://docs.meridianapps.com/hc/en-us/articles/360039668414-Beacons-App-Walkthrough-Modes).
+- Read about how to use the [Meridian Manager App Walkthrough Modes](Meridian-Manager-App-user-guide-iOS).

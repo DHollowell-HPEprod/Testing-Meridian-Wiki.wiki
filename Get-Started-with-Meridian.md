@@ -56,7 +56,7 @@ The Meridian Editor’s Beacons Management provides greater control over the Bea
 
 With Beacons Management you can review your deployed Beacons, track Beacon battery levels, and edit Beacon values.
 
-> Remote Beacons Management is only supported on HPE Aruba Networking and wireless local area networks (WLAN). If you’re using a non-HPE Aruba Networking WLAN, you’ll need to use the Meridian Manager app to [manually scan you deployed Beacons](https://docs.meridianapps.com/hc/en-us/articles/360039668414).
+> Remote Beacons Management is only supported on HPE Aruba Networking and wireless local area networks (WLAN). If you’re using a non-HPE Aruba Networking WLAN, you’ll need to use the Meridian Manager app to [manually scan you deployed Beacons](Meridian-Manager-App-user-guide-iOS).
 
 #### Controller
 

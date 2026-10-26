@@ -20,9 +20,9 @@ Complete these steps to enable Meridian.
 
 ASSET TRACKING NOTE - In order for the Web Secure Socket to open between the HPE Networking Infrastructure and the Meridian Cloud, you must successfully deploy an HPE Networking AP using the Meridian Manager app and configure an Asset Tag using the Meridian Manager app.
 
-[Meridian Manager app](https://docs.meridianapps.com/article/310-deploying-beacons)
+[Meridian Manager app](Deploying-Beacons-using-Meridian-Manager-App-iOS)
 
-[Meridian Manager app](https://docs.meridianapps.com/article/340-tag-assets-with-the-tags-app)
+[Meridian Manager app](Tag-Management-with-the-Meridian-Manager-App-iOS)
 
 ### \
 Information Needed for Meridian Editor HPE Networking Network Configuration
@@ -56,7 +56,7 @@ If you need to find your Meridian Editor location ID, the following image shows 
 
 ### Configuring Beacons Management
 
-InstantOS 8.3.x & 8.4.x contain the older BLE Management configuration from it's 6.5.x predecessor. You can find that [here](https://docs.meridianapps.com/article/613-configure-instant-65x-for-asset-tracking). **However, it is recommended to use the newer IoT transportProfile mechanism** shown below; 
+InstantOS 8.3.x & 8.4.x contain the older BLE Management configuration from it's 6.5.x predecessor. You can find that [here](HPE-Networking-Instant-6.5.x-Meridian-Beacons-Management-And-Asset-Tracking-Configuration-Guide). **However, it is recommended to use the newer IoT transportProfile mechanism** shown below; 
 
 1.  Go to the VC Web UI 
 2.  Go to Services \> RTLS.
@@ -74,7 +74,7 @@ InstantOS 8.3.x & 8.4.x contain the older BLE Management configuration from it's
 
 ### Configuring for Asset Tracking
 
-InstantOS 8.3.x & 8.4.x contain the older Asset Tracking configuration from it's 6.5.x predecessor. You can find that [here](https://docs.meridianapps.com/article/613-configure-instant-65x-for-asset-tracking). **However, it is recommended to use the newer IoT transportProfile mechanism** shown below; 
+InstantOS 8.3.x & 8.4.x contain the older Asset Tracking configuration from it's 6.5.x predecessor. You can find that [here](HPE-Networking-Instant-6.5.x-Meridian-Beacons-Management-And-Asset-Tracking-Configuration-Guide). **However, it is recommended to use the newer IoT transportProfile mechanism** shown below; 
 
 1.  - Go to the VC Web UI 
     - Go to Services \> RTLS.

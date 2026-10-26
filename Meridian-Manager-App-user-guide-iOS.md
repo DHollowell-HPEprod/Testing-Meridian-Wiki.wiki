@@ -25,7 +25,7 @@ If you don’t have an account in the Meridian Editor, contact a current Meridia
 
 Before you can deploy Beacons & Tags to a map, you’ll need to have a map set up for your location in the Editor. If you don’t have a map set up in the Editor, please contact Meridian.
 
-> For more information on the Meridian Editor map creation process, please see the [Creating Meridian Maps](https://docs.meridianapps.com/article/309-creating-meridian-maps) article.
+> For more information on the Meridian Editor map creation process, please see the [Creating Meridian Maps](Map-Creation) article.
 
 ###  
 

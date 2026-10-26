@@ -44,7 +44,7 @@ If you have already created an IoT profile for the new location, then modify the
 
     https://edit.meridianapps.com/api/beacons/manage/reset/hard
 
-See  [BLE Management config docs](https://docs.meridianapps.com/hc/en-us/sections/360006480194) on where to adjust BLE URL for your version of AOS.  Configuring the IoT profile can done using the GUI or the CLI.
+See  [BLE Management config docs](Home#beacons-management-and-access-point-configuration) on where to adjust BLE URL for your version of AOS.  Configuring the IoT profile can done using the GUI or the CLI.
 
 If you have not created an IoT profile, then create an IoT profile using similar syntax:
 

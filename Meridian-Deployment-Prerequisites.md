@@ -45,7 +45,7 @@ The following are the prerequisites for using BLE Tags for asset tracking.
 
 [Go here for information on how to deploy BLE Tags with the Meridian Manager app](Tag-Management-with-the-Meridian-Manager-App-iOS).
 
-[Go here for information on how to configure a HPE Aruba Network for asset tracking](https://docs.meridianapps.com/hc/en-us/sections/360006480194-Configure-Aruba-Hardware).
+[Go here for information on how to configure a HPE Aruba Network for asset tracking](Home#beacons-management-and-access-point-configuration).
 
 [Go here for information on how to manage BLE Tags in the Meridian Editor](Manage-Tags-in-the-Editor).
 

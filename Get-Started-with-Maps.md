@@ -41,7 +41,7 @@ You’re now ready to send your map images to the Meridian Maps team.
 
 ![](assets/360053532593-meridian_ids_floor.png)
 
-- In your email, please included the Location ID, Floor ID for each map image, and any other special instructions you have. (Go here to read [finding specific Meridian IDs or keys](https://docs.meridianapps.com/article/740-using-meridian-editor-keys-ios).)
+- In your email, please included the Location ID, Floor ID for each map image, and any other special instructions you have. (Go here to read [finding specific Meridian IDs or keys](Using-Meridian-Editor-Keys-iOS).)
 - In general, it takes the Meridian Maps team 2-3 business days to complete a floor’s map image. If there’s more than one map image, add one day for each additional map image.
 
 > Only **one** map is granted for each Proof of Concept (POC) or Not for Resale (NFR) kit.
@@ -63,11 +63,11 @@ Once the map image has been uploaded to a floor, there are some steps you’ll n
 
 Once the Meridian Maps team has created one or more of the map images for your location, and you’ve finished configuring it, make sure to review the floor in the Editor. You can also review the floor in the Aruba Meridian app.
 
-- Go here to read about [previewing floors in the Aruba Meridian app](https://docs.meridianapps.com/hc/en-us/articles/360040164693-Preview-Your-App).
+- Go here to read about [previewing floors in the HPE Meridian Viewer App](https://apps.apple.com/cy/app/hpe-meridian-viewer/id6739507321).
 
 ### 7. Next Steps
 
 Once you have a Meridian map, you can get started adding placemarks and routing for Blue Dot wayfinding location services and asset tracking.
 
-- Go here to read about how to [Add Placemarks to a Floor](https://docs.meridianapps.com/hc/en-us/articles/360040164233-Add-Placemarks-to-a-Floor).
-- Go here to read about how to [Draw a Route](https://docs.meridianapps.com/hc/en-us/articles/360040164153-Draw-a-Route) on a floor.
+- Go here to read about how to [Add Placemarks to a Floor](Map-Editor-Placemarks).
+- Go here to read about how to [Draw a Route](Map-Editor-Routing) on a floor.
