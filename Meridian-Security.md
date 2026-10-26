@@ -68,7 +68,7 @@ If your visitors have another way to access the content in your app, the app lev
 
 > If you have an older version of your app that doesn’t have app level login, **visitors with the old version will be able to access all of the content in your app** even if you’ve enabled app level login in the new version. If you want to use app level login, it’s best to add it to all published versions of your app.
 
-> It’s important to know that your Meridian-powered app content can be accessed using the Aruba Meridian app, if you have an account for that location or organization **or** a share link from someone who has an account.
+> It’s important to know that your Meridian-powered app content can be accessed using the HPE Meridian Viewer app, if you have an account for that location or organization **or** a share link from someone who has an account.
 
 > There are other ways to access a location’s data. The Meridian API is open, which means anyone with a location ID can request data for that location through the API. Android also has apps that can launch specific screens within other apps, which makes it possible to bypass the Meridian-powered app login screen.
 
