@@ -61,7 +61,7 @@ Once the map image has been uploaded to a floor, there are some steps you’ll n
 
 ![mceclip0.png](assets/7578584344727-mceclip0.png)
 
-Once the Meridian Maps team has created one or more of the map images for your location, and you’ve finished configuring it, make sure to review the floor in the Editor. You can also review the floor in the Aruba Meridian app.
+Once the Meridian Maps team has created one or more of the map images for your location, and you’ve finished configuring it, make sure to review the floor in the Editor. You can also review the floor in the HPE Meridian Manager app.
 
 - Go here to read about [previewing floors in the HPE Meridian Viewer App](https://apps.apple.com/cy/app/hpe-meridian-viewer/id6739507321).
 
