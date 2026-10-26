@@ -40,6 +40,9 @@ Once Beacons have been physically deployed throughout a location, you can use th
 
 ![](assets/360052628754.png)
 
-[Aruba Meridian Manager](Meridian-Manager-App-user-guide-iOS) app is available for download on the Apple App Store. It’s compatible with iOS devices using iOS 9.1 and higher. The app combined with the Editor’s Beacons Management feature, will give you greater control over your deployed Beacons.
+[HPE Meridian Manager](Meridian-Manager-App-user-guide-iOS) app is available for download on the Apple App Store and Android Play store. The app combined with the Editor’s Beacons Management feature, will give you greater control over your deployed Beacons.
 
-[![Download Beacons from the App Store](assets/360053536173-app_store_badge.svg)](https://apps.apple.com/us/app/aruba-meridian-manager/id1597829326)
+
+[iOS HPE Meridian Manager](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239)
+
+[Android HPE Meridian Manager](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US)
