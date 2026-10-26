@@ -2,7 +2,7 @@
 
 ## **AUTOMATED MONITORING TOOLS USE FOR PRODUCTION**
 
-Aruba Meridian software utilizes Google Cloud Engine.  We use their Dev Ops tools to monitor the health of the service in production.
+Meridian software utilizes Google Cloud Engine.  We use their Dev Ops tools to monitor the health of the service in production.
 
 ### **ISSUE PRIORITY LEVELS**
 
@@ -14,11 +14,11 @@ Aruba Meridian software utilizes Google Cloud Engine.  We use their Dev Ops tool
 | **Level 3** | Any irregularity in service that affects some functionality for a small number of customers. | Untranslated word on certain Android devices, slower than normal response time in Editor, etc. | 2 days | 1 week |
 | **Level 4** | Minor inconvenience or variance in service affecting a very small number of customers. | Obscure Android device crashes when running obscure Android version, cosmetic bugs, etc. | 2 days | 2 weeks |
 
-*\* Acknowledge & Status Update Times are limited to USA Business Hours.  Emergencies during off-hours, contact TAC at* [*https://asp.arubanetworks.com/*](https://asp.arubanetworks.com/ "https://asp.arubanetworks.com/")
+*\* Acknowledge & Status Update Times are limited to USA Business Hours.  Emergencies during off-hours, contact TAC at* [*networkingsupport.hpe.com*](https://networkingsupport.hpe.com/ "https://networkingsupport.hpe.com/")
 
 **SLA FOR RESPONSE**
 
-Aruba Meridian software utilizes Google Cloud Engine, and accordingly our response time depends on Google’s. Google notes a monthly uptime of 99.95%: <https://cloud.google.com/compute/sla>.
+Meridian software utilizes Google Cloud Engine, and accordingly our response time depends on Google’s. Google notes a monthly uptime of 99.95%: <https://cloud.google.com/compute/sla>.
 
 **MAINTENANCE SCHEDULE**
 
