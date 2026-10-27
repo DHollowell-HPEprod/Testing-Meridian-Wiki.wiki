@@ -4,16 +4,6 @@
 
 This guide describes the setup and configurations required for supporting Meridian Beacons Management and Asset Tracking on the HPE Networking Instant.
 
-### Contacting Support
-
-Table 1:  *Contact Support*
-
-|  |  |
-|----|----|
-| Main Site | [meridianapps.com](https://meridianapps.com/ "https://meridianapps.com/") |
-| Meridian Support | [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com") |
-| Airheads Social Forum and Knowledge Base | [community.arubanetworks.com](https://community.arubanetworks.com/ "https://community.arubanetworks.com/") |
-
 ### Assumptions
 
 This article assumes that the user has admin rights to configure their infrastructure according to HPE Networking deployment guide.  The user must also have admin access to an active Meridian Editor account with the required Meridian SKUs enabled for beacons management and/or asset tracking.
@@ -160,4 +150,4 @@ At least one asset tag must be added and within in range of a configured AP befo
 
 ## Summary
 
-This guide provides the fundamental components necessary to configure the infrastructure to communicate with Meridian Servers for Beacons Management and Asset Tracking. If the system does not work as expected after completing all the steps described above, please contact [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com").
+This guide provides the fundamental components necessary to configure the infrastructure to communicate with Meridian Servers for Beacons Management and Asset Tracking. If the system does not work as expected after completing all the steps described above, please reach out to your account manager or contact us via the [network support portal](https://networkingsupport.hpe.com/).
