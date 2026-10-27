@@ -33,7 +33,7 @@ Information Needed for Meridian Editor HPE Networking Network Configuration
 | Location ID | <https://edit.meridianapps.com/apps/%7BLocation> ID} |
 | **Beacons Management URLs ---** |   |
 | Global Beacons Management URL | <https://edit.meridianapps.com/api/beacons/manage> |
-| EU Beacons Management URL | [https://edit.eu-meridianapps.com/api/beacons/manage](https://edit.meridianapps.com/api/beacons/manage) |
+| EU Beacons Management URL | [https://edit-eu.meridianapps.com/api/beacons/manage](https://edit-eu.meridianapps.com/api/beacons/manage) |
 | **Access Token** | Access Token (available in Meridian Editor) |
 | BLE Operation Mode | Beaconing |
 | **Global Tag Ingestion URL ---** |   |
