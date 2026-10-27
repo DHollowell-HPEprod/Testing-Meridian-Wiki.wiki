@@ -120,7 +120,6 @@ Find guides, references, and release notes for Meridian. For an A–Z list, see 
 - [REST API](REST-API)
 - [Authenticate to the API](Authenticate-to-the-API)
 - [Location API Reference Overview](Location-API-Reference-Overview)
-- [Using the Maps API](Using-the-Maps-API)
 - [Organization API Reference](Organization-API-Reference)
 - [Asset Tracking REST API](Asset-Tracking-REST-API)
 - [Asset Tracking gRPC Streaming API (Go)](Asset-Tracking-GRPC-Streaming-API-Go)

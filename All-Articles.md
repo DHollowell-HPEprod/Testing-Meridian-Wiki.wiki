@@ -113,7 +113,6 @@ A–Z index of every article. [Back to Home](Home)
 - [Location Sharing (iOS SDK)](Location-Sharing-iOS-SDK)
 - [Location Sharing User (LSU) Privacy](Location-Sharing-User-LSU-Privacy)
 - [Locations API Endpoint](Locations-API-Endpoint)
-- [Locations Maps API Endpoint](Locations-Maps-API-Endpoint)
 - [Locations Placemarks API Endpoint](Locations-Placemarks-API-Endpoint)
 - [Locations Search API Endpoint](Locations-Search-API-Endpoint)
 - [Logging](Logging)
@@ -200,7 +199,6 @@ A–Z index of every article. [Back to Home](Home)
 - [Using Fine Time Measurement (FTM) Beta](Using-Fine-Time-Measurement-FTM)
 - [Using Meridian Editor Keys (Android)](Using-Meridian-Editor-Keys-Android)
 - [Using Meridian Editor Keys (iOS)](Using-Meridian-Editor-Keys-iOS)
-- [Using the Maps API](Using-the-Maps-API)
 
 ### W
 

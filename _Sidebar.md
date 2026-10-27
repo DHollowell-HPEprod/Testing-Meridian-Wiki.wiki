@@ -96,7 +96,6 @@
 - [REST API](REST-API)
 - [Authenticate to the API](Authenticate-to-the-API)
 - [Location API Reference](Location-API-Reference-Overview)
-- [Maps API](Using-the-Maps-API)
 - [Organization API](Organization-API-Reference)
 - [Asset Tracking REST API](Asset-Tracking-REST-API)
 
