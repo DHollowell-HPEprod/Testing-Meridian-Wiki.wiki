@@ -2,7 +2,7 @@
 
 Multi-tenant Beacons are location Beacons that are shared between one location and one or more other locations.
 
-> If you’d like to set up multi-tenant Beacons, please email us at [customers@meridianapps.com](mailto://customers@meridianapps.com).
+> If you’d like to set up multi-tenant Beacons, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 ### How Multi-tenant Beacons Work
 
@@ -25,4 +25,4 @@ There are several limitations to multi-tenant Beacons that are worth mentioning.
 - In the Meridian Editor, Beacons Management isn’t available for child locations.
 - BLE Tags aren’t currently available for child locations.
 
-> When a floor becomes a parent, the map image can no longer be edited. If you need to edit a parent map image, please email us at [customers@meridianapps.com](mailto://customers@meridianapps.com).
+> When a floor becomes a parent, the map image can no longer be edited. If you need to edit a parent map image, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
