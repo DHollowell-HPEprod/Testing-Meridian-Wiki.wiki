@@ -2,7 +2,7 @@
 
 Getting up and running with a Meridian PoC may seem like a daunting task, but there are just a few simple steps.  This document provides quickly consumable resources to help you quickly discover how you can easily get your PoC environment up and running.  
 
-Should you have any questions, reach out to your SE or the Meridian team at <evals@meridianapps.com>
+Should you have any questions, reach out to your SE or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 *If you are not currently engaged with a Meridian PoC, but are interested in evaluating Meridian technologies, reach out to your HPE Networking account team directly for assistance.*
 
