@@ -98,8 +98,6 @@ The placement of Beacons will affect the movement of the blue dot in the Meridia
 
 Beacons can be placed using adhesives, wall mounts, and ceiling mounts. Outdoor Beacons can be placed inside outdoor cases to protect them from wind, dust, and other outdoor elements.
 
-For more information on using mounting brackets to improve the ease of replacing mounted Beacons, please see our [Indoor Mounting Bracket (PDF)](media/Beacons_IndoorBracket.pdf) and [Outdoor Mounting Bracket (PDF)](media/Beacons_OutdoorBracket.pdf) guides.
-
 Beacons should be placed about every 30 feet or so. If a Beacon is placed on a wall, it should be placed high enough that people can’t easily take them.
 
 ### Can I move all of my Beacons from one Editor location to another?
