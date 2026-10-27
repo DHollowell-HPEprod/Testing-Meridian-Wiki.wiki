@@ -32,7 +32,7 @@ The Meridian Editor and the Meridian APIs are hosted on Google Cloud Services. A
 
 The Meridian SDK requests are tied to a specific location ID in the Meridian Editor.
 
-> For European customers concerned with General Data Protection Regulation (GDPR) requirements, Meridian offers Google Cloud servers hosted entirely within the European Union. For more information about this, please email us at: [customers@meridianapps.com](mailto://customers@meridianapps.com).
+> For European customers concerned with General Data Protection Regulation (GDPR) requirements, Meridian offers Google Cloud servers hosted entirely within the European Union. For more information about this, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 #### Datastore
 
