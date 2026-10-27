@@ -6,7 +6,7 @@ This article covers the broad steps you’ll need to complete before using blue 
 
 - A Meridian Blue Dot Wayfinding subscription. (Go here to read more about [Blue Dot wayfinding](Blue-Dot).)
 - A Meridian floor with a map. (Go here to read more about [Meridian maps](Maps).)
-- A Meridian Editor account. (Email <customers@meridianapps.com> if you’re having trouble accessing the Meridian Editor.)
+- A Meridian Editor account
 - The HPE Meridian Manager app for deploying BLE Beacons hardware. [iOS HPE Meridian Manager](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239) or [Android HPE Meridian Manager](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US)
 - Beacons hardware
 - HPE Networking controller and access point (AP) hardware. *Recommended*. (Go here to read more about [HPE Aruba networking hardware](https://www.hpe.com/us/en/products/networking/aruba-access-points.html).)
