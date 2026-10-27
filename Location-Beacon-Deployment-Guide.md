@@ -67,7 +67,7 @@ There are three mounting options are available for battery-powered Beacons:
 - Indoor mounting bracket
 - Outdoor mounting enclosure  
 
-> The mounting brackets not only make replacing Beacons easier, but they're also quicker to install since the brackets come with a single piece of adhesive, versus the 4 small pieces used for a standalone beacon (that is, peeling 1 vs. 4 stickers is faster). You can read more about the mounting options [here](https://support.arubanetworks.com/Documentation/tabid/77/DMXModule/512/Command/Core_Download/Default.aspx?EntryId=18669).
+> The mounting brackets not only make replacing Beacons easier, but they're also quicker to install since the brackets come with a single piece of adhesive, versus the 4 small pieces used for a standalone beacon (that is, peeling 1 vs. 4 stickers is faster).
 
 |  |  |  |
 |----|----|----|
@@ -120,7 +120,7 @@ Examples of where to place Beacons in this environment are:
 
 This section describes the steps you'll need to take to create and implement a Location Beacon deployment plan. 
 
-> Before you can do this, you'll need at least one map in the Meridian Editor. If you don't have a Meridian map,  [please read about how to start that process](Map-Creation). You'll also need to  [download the iOS Meridian Manager app](https://itunes.apple.com/us/app/aruba-beacons/id937050218?mt=8). 
+> Before you can do this, you'll need at least one map in the Meridian Editor. If you don't have a Meridian map,  [please read about how to start that process](Map-Creation). You'll also need to download the [iOS HPE Meridian Manager](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239) or [Android HPE Meridian Manager](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US) app
 
 The steps are:
 
