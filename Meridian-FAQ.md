@@ -58,7 +58,7 @@ On other Android devices, this is controlled by the Region setting. Unfortunatel
 
 Maps used in our Meridian-powered apps need to be formatted in a specific way. The Meridian Editor doesn’t currently support direct uploading of maps.
 
-> Please send your map as a **high resolution** PNG, PDF, or JPEG image file to maps@meridianapps.com.
+> Please send your map as a **high resolution** PNG, PDF, or JPEG to your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 ### **Does Meridian support 3rd-party beacon hardware?**
 
