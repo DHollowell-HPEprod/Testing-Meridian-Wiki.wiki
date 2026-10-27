@@ -30,7 +30,7 @@ The Meridian Samples app is included with the Android SDK to demonstrate common 
 •**Location sharing map** - how to show your friends on the map\
 •**Overlay** - how to overlay graphics on the map.  How to create custom overlay markers and make overlays respond to map events\
 •**MapView** - how to use the MapView instead of the MapFragment. How to customize directions route color, customize the bluedot, and highlight markers\
-•**Bottom Sheet (beta)** - how to use the map fragment that includes a bottom sheet
+•**Bottom Sheet** - how to use the map fragment that includes a bottom sheet
 
 •**Google Maps** - how to switch between Google and Meridian maps\
 •**Deep links** - how to deeplink to a placemark
