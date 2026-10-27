@@ -135,7 +135,7 @@ Once you have a Meridian map, you'll start by adding routing to your maps in the
 
 Here's an example of what some finished routing might look like:
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig1.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig1.png)
 
 *FIGURE 1: Each node in the routing represents a point at which the Meridian-powered app's turn-by-turn directions will give your users a new direction.*
 
@@ -143,7 +143,7 @@ Here's an example of what some finished routing might look like:
 
 After the routes are created, review the map and identify the hallways (paths) and open spaces (areas).
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig2.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig2.png)
 
 *FIGURE 2: Identify the paths and areas where the blue dot will be displayed.*
 
@@ -153,7 +153,7 @@ If HPE APs with Bluetooth low-energy (BLE) Beacons have already been deployed, y
 
 Here's an example of a location with already deployed access point Beacons (APB).
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig3.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig3.png)
 
 *FIGURE 3: You won't need to deploy battery-powered Beacons in places where there are already existing APBs. *
 
@@ -167,7 +167,7 @@ You can place the physical Beacons either on the ceiling or, if that's not possi
 
 In the example below, APBs and battery-powered Beacons are used to complete the path model.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig4.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig4.png)
 
 *FIGURE 4: An example of how Location Beacons should be deployed along hallways.*
 
@@ -179,7 +179,7 @@ Only use APBs for the placement model if it's appropriate to do so. If there are
 
 Not all hallways will be on a single floor or will have obvious locations to place Beacons. In *Figure 5*, the hallway is open to the floor above, which makes it difficult place Beacons in the middle of the hallway, such as the ceiling. Although the hallway is wide, a path model deployment will work, because what's important is showing where the user is along the hallway.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig5.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig5.png)
 
 *FIGURE 5: An alternate use case for path model to deliver expected blue dot behavior.*
 
@@ -193,7 +193,7 @@ Use the area placement model in open areas, because your visitors will have more
 
 While the path model employs only two Beacons and tracks movement along one dimension, the area model uses three Beacons to track the user along two dimensions.  Since there are no walls to be concerned with, it's ok to have the blue dot move more freely within the space.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig6.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig6.png)
 
 *FIGURE 6: Deploy Beacons using the area model.*
 
@@ -201,7 +201,7 @@ While the path model employs only two Beacons and tracks movement along one dime
 
 *Figure 7 *shows the final result after all the Beacons have been deployed to meet the blue dot requirements for both path and area models. Keep in mind: configure Beacons for location if it satisfies the use case, otherwise configure it for proximity so that it can still be used for Beacons Management.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig7.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig7.png)
 
 *FIGURE 7: The end result after applying Beacon deployment techniques.*
 
@@ -215,7 +215,7 @@ One of the most challenging situations is an open area that is open to floors ab
 
 The problem with this layout is floor hopping. Floor hopping is a behavior where, for example, the blue dot will show the user on Level 2, when they're physically on level 1. This happens if the mobile device has a direct line of sight or is able to hear a Beacon from the other floors.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig8.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig8.png)
 
 *FIGURE 8: Open area that is open to floors above is susceptible to floor hopping.*
 
@@ -225,11 +225,11 @@ Use the following techniques to avoid floor hopping in multi-level open areas:
 - Face the Beacons into the hallway or inner open area.
 - Use physical barriers to attenuate Beacon signals.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig9.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig9.png)
 
 *FIGURE 9: To minimize floor hopping on the main floor, place Beacons facing downwards or under furniture. On upper floors, use physical barriers to attenuate signal and reduce line of sight to the open area.*
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig10.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig10.png)
 
 *FIGURE 10: Example of Beacon placements for all levels susceptible to floor hopping.*
 
@@ -253,11 +253,11 @@ Even with all these challenges, the same techniques for avoiding floor hopping s
 
 Here are some lessons learned from a deployment at a football stadium.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig12.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig12.png)
 
 *FIGURE 12: The minimized line of sight caused signal to bleed to the level above resulting in floor hopping.*
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig13.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig13.png)
 
 *FIGURE 13: Beacons place in direct line of sight to elevated walkways will cause the blue dot to floor hop.*
 
@@ -267,7 +267,7 @@ Beacons aren't usually placed in stairways, but stairwells may be an exception. 
 
 For example, a user enters the stairwell on level 1 and climbs the stairs to level 2. As the user approaches the entry way to level 2, the map will load and by the time the user is in the hallway of level 2, the map will be ready for use.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig14.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig14.png)
 
 *FIGURE 14: Beacons placed in stairwells helps to reduce map transition delays.*
 
@@ -289,6 +289,6 @@ Only configure a map to use GPS if GPS is possible, otherwise you won't get a gr
 
 The same techniques used for indoor to outdoor are the same as those used for multi-level open areas: minimize signal bleed and eliminate line of sight.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/location_beacon_deployment_plan_fig15.png)
+![](assets/github-docs-location_beacon_deployment_plan_fig15.png)
 
 *FIGURE 15: At the building exits, minimize signal bleed and line of sight to outside by placing the Beacons inside the doorway, facing into the building.*

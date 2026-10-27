@@ -51,7 +51,7 @@ If you need to find your Meridian Editor location ID, the following image shows 
 
 > Required for AOS 6.5.4.x.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/aos652_3.png)
+![](assets/github-docs-aos652_3.png)
 
 ###  
 
@@ -150,7 +150,7 @@ Command: `show ap debug ble-relay disp-attr`
 
 You can also validate your Tags are reporting via the Meridian Editor. The "Last Heard" value should show "a few seconds ago".
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/aos652_5.png)
+![](assets/github-docs-aos652_5.png)
 
 #### Notes on Web Socket connection for Asset Tracking
 

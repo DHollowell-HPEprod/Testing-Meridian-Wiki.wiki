@@ -52,7 +52,7 @@ Information Needed for Meridian Editor HPE Networking Network Configuration
 
 If you need to find your Meridian Editor location ID, the following image shows where to find that.
 
-![](http://arubanetworks.github.io/meridian-docs/docs/help/media/aos652_3.png)
+![](assets/github-docs-aos652_3.png)
 
 ### Configuring Beacons Management
 
