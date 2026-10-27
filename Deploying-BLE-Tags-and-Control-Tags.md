@@ -77,7 +77,7 @@ The location of the tag is calculated on the Meridian server based on the tag's 
 
 To help administrators improve the accuracy of tracking tags, Meridian implemented control tags as a tool to quantify the difference between a tag's physical location and the tag's observed location as reported by the APs. The same BLE tag hardware that is used for asset tracking is the same hardware that is used as a control tag. The difference in configuration is that a control tag is placed on the map in a specific location, but a tag used for tracking is not.
 
-Before deploying Control Tags in your location, verify with [customers@meridianapps.com](mailto:customers@meridianapps.com) that the control tag feature is enabled for the map where control tags are to be deployed.  This is not a standard feature and must be enabled for the functionality to work.  This feature must be enabled on each map where control tags are deployed.
+Before deploying Control Tags in your location, verify with your Meridian contact that the control tag feature is enabled for the map where control tags are to be deployed.  This is not a standard feature and must be enabled for the functionality to work.  This feature must be enabled on each map where control tags are deployed.
 
 **Note:** *Control Tags do not automatically improve the accuracy of tracking tags. They are used only as a tool to quantify the difference between a tag's physical location and the tag's observed location as reported by the APs.*
 
