@@ -21,7 +21,7 @@ SVG map images should be at least **1536px x 2048px**
 
 ### Map Upload Process
 
-> Contact Meridian at **maps@meridianapps.com** to enable map uploading in the Editor.
+> Please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/) to enable map uploading in the Editor.
 
 When an SVG map file is uploaded, the Editor will determine whether the SVG file is valid or invalid. If it’s invalid, the SVG will be rejected.
 
