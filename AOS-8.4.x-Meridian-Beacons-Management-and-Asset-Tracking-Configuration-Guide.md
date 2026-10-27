@@ -6,16 +6,6 @@
 
 This guide describes the setup and configurations required for supporting Meridian Beacons Management and Asset Tracking on the Aruba Controller.
 
-### Contacting Support
-
-Table 1:  *Contact Support*
-
-|  |  |
-|----|----|
-| Main Site | [meridianapps.com](https://meridianapps.com/ "https://meridianapps.com/") |
-| Meridian Support | [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com") |
-| Airheads Social Forum and Knowledge Base | [community.arubanetworks.com](https://community.arubanetworks.com/ "https://community.arubanetworks.com/") |
-
 ### Assumptions
 
 This article assumes that the user has admin rights to configure their infrastructure according to Aruba's deployment guide using Aruba Controllers and Access Points (APs).  The user must also have admin access to an active Aruba Meridian Editor account and the required Meridian SKU are enabled for beacons management and/or asset tracking.
@@ -405,4 +395,4 @@ If the TransportContext status does not get to ***Connection Established***, the
 
 ## Summary
 
-This guide provides the fundamental components necessary to configure the infrastructure to communicate with Meridian Servers for Beacons Management and Asset Tracking. If the system does not work as expected after completing all the steps described above, you may contact us as [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com").
+This guide provides the fundamental components necessary to configure the infrastructure to communicate with Meridian Servers for Beacons Management and Asset Tracking. If the system does not work as expected after completing all the steps described above, please reach out to your account manager or contact us via the [network support portal](https://networkingsupport.hpe.com/).
