@@ -1,7 +1,7 @@
 # Deploying Beacons using Meridian Manager App (iOS)
 
-Beacons can be deployed using the Meridian Manager App.\
-Download the App from [Apple App store](https://apps.apple.com/us/app/aruba-meridian-manager/id1597829326).
+Beacons can be deployed using the HPE Meridian Manager App.\
+Download [iOS HPE Meridian Manager](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239) or [Android HPE Meridian Manager](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US)
 
 ### Adding Beacons (Location Type)
 
