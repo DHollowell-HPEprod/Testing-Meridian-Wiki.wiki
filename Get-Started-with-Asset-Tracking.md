@@ -7,11 +7,11 @@ This article covers the broad steps you’ll need to take to get started with BL
 - A Meridian Tags subscription. (Go here to read more about [asset tracking with Meridian and BLE Tags](Asset-Tracking).)
 - A Meridian Maps subscription. (Go here to read more about [Meridian Maps](Maps).) *Recommended*.
 - A Meridian floor with a map. (Go here to read more about [Meridian maps](Maps).) *Optional*.
-- A Meridian Editor account. (Email <customers@meridianapps.com> if you’re having trouble accessing the Meridian Editor.)
+- A Meridian Editor account
 - BLE Tags hardware. (Go here to read more about [BLE Tags hardware](https://www.arubanetworks.com/products/location-services/aruba-tags/).) *Required*.
-- HPE Aruba Networking controller and access point (AP) hardware. *Required*. (Go here to read more about [networking hardware](https://www.arubanetworks.com/products/networking/).)
+- HPE Networking controller and access point (AP) hardware. *Required*. (Go here to read more about [networking hardware](https://www.hpe.com/us/en/products/networking/aruba-access-points.html).)
 
-If you’re lacking one of the prerequisites, [please contact Meridian for help](mailto:customers@meridianapps.com).
+If you’re lacking one of the prerequisites, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 ### 1. Review Your Map in the Meridian Editor
 
@@ -54,8 +54,6 @@ Once you’ve identified assets you’d like to track and added some Tag Labels,
 Control Tags are used to improve the location accuracy of tracked assets. Control Tags are unmoving Tags with known locations that the Meridian Editor uses to calibrate the accuracy of moving assets.
 
 - Go here to read about how [Control Tags Improve Asset Tracking Accuracy](Deploying-BLE-Tags-and-Control-Tags).
-
-> Contact [Meridian](mailto:customers@meridianapps.com) for help with Control Tags.
 
 ### 7. Use the Meridian Web SDK to Track Assets
 
