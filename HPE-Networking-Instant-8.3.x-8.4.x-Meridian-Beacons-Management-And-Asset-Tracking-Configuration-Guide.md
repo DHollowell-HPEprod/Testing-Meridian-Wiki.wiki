@@ -91,4 +91,4 @@ InstantOS 8.3.x & 8.4.x contain the older Asset Tracking configuration from it's
 
 ### Summary
 
-This guide provides the fundamental components necessary to configure the infrastructure to communicate with Meridian Servers for Beacons Management and Asset Tracking. If the system does not work as expected after completing all the steps described above, you may contact us as [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com").
+This guide provides the fundamental components necessary to configure the infrastructure to communicate with Meridian Servers for Beacons Management and Asset Tracking. If the system does not work as expected after completing all the steps described above, please reach out to your account manager or contact us via the [network support portal](https://networkingsupport.hpe.com/).
