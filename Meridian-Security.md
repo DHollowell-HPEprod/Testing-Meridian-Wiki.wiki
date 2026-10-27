@@ -4,7 +4,7 @@ This article describes Meridian’s systems as they relate to security and priva
 
 ### Overview
 
-[![](assets/360057381953-meridian_flow.png)](media/meridian_flow.png)
+[![](assets/360057381953-meridian_flow.png)](assets/360057381953-meridian_flow.png)
 
 *Click the image to see an enlarged version.*
 

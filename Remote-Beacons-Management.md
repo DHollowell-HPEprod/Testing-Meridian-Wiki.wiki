@@ -120,7 +120,7 @@ This generates the Access Token you’ll need to configure your Aruba wireless n
 
 #### Beacon Changesets
 
-[![](assets/360052628634.png)](media/meridian_flow.png)
+[![](assets/360052628634.png)](assets/360052628634.png)
 
 *Click the image to see an enlarged version.*
 
