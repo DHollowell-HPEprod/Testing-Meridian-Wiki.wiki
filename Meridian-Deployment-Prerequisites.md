@@ -9,8 +9,8 @@ There are many different ways to configure an HPE Aruba network for use with Mer
 The following are the prerequisites for a Meridian Beacon deployment.
 
 - A Meridian Editor account.
-- HPE Aruba Beacons (Battery, USB, or Access Point Beacons).
-- [Meridian Manager app](https://apps.apple.com/us/app/aruba-meridian-manager/id1597829326).
+- HPE Aruba Beacons (Battery, or Access Point Beacons).
+- [iOS HPE Meridian Manager App](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239) or [Android HPE Meridian Manager App](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US)
 
 ### Network Ports
 
@@ -39,7 +39,7 @@ The following are the prerequisites for enabling the Meridian Editor’s Remote 
 The following are the prerequisites for using BLE Tags for asset tracking.
 
 - BLE Tags.
-- [Meridian Manager app](https://apps.apple.com/us/app/aruba-meridian-manager/id1597829326).
+- [iOS HPE Meridian Manager App](https://apps.apple.com/us/app/hpe-meridian-manager/id6739507239) or [Android HPE Meridian Manager App](https://play.google.com/store/apps/details?id=com.hpe.meridian.manager&hl=en_US)
 - HPE Aruba NetworkingAccess Points (APs).
 - HPE Aruba Networking controller / Any [HPE Aruba Networking AP Management platform](Supported-Access-Points-AP-Management-Solutions-for-configuring-Meridian).
 
@@ -48,9 +48,3 @@ The following are the prerequisites for using BLE Tags for asset tracking.
 [Go here for information on how to configure a HPE Aruba Network for asset tracking](Home#beacons-management-and-access-point-configuration).
 
 [Go here for information on how to manage BLE Tags in the Meridian Editor](Manage-Tags-in-the-Editor).
-
-#### Detailed Prerequisite Information
-
-[TABLE]
-
-> These versions are derived from [Aruba's End of Life dates](https://www.arubanetworks.com/support-services/end-of-life)
