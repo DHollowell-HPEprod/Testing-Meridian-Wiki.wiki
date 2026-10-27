@@ -74,11 +74,9 @@ If your visitors have another way to access the content in your app, the app lev
 
 ### API Security
 
-By default, the Meridian API is a public API. This means that anyone with a valid location ID can use the API to get information from that location.
+As of March 18th, 2020, all public-facing Meridian APIs require authentication for all uses, including reading and writing operations. All APIs support Token authentication.
 
-The API’s security relies on obscurity. The location ID a long numeric string that’s a part of the Meridian Editor’s URL for that location. However, the only way to see that URL with the location ID is by logging into that location in the Editor.
-
-> If this level of security isn’t acceptable, a Meridian admin can force the API for your location to require token authentication. If you’d like to enable this, please [contact Meridian](mailto://developers@meridianapps.com).
+There are a few Location Sharing APIs that support Basic authentication as well, but Token authentication is still recommended in these instances.
 
 > For more information about token authentication, please see this article on [Token Authentication](Authenticate-to-the-API).
 
