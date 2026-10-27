@@ -1889,7 +1889,7 @@ Fixed: An issue uploading images on the Feature page.
 - Improved: Internal analytics.
 - Improved: It’s now possible to get user permissions for a specific location and the current user using `/api/locations/{location ID}/user_permission_level`.
 - Improved: Location and Organization search has some new filters.
-- Improved: Meridian documentation has moved to Help Scout here: http://meridianapps.helpscoutdocs.com
+- Improved: Meridian documentation has moved
 - Improved: Miscellaneous UI improvements.
 - Improved: Omnibox search results include portals and routing.
 - Improved: The Campaign list now shows enabled/disabled status.
