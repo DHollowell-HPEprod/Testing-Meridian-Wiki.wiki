@@ -4,8 +4,6 @@ Using the Meridian Maps API, you can download the map SVG images from the Editor
 
 You can test any Meridian API endpoint by entering that URL in your browser.
 
-> Before using the API to upload edited SVG map images, please contact us at <maps@meridianapps.com> to enable this. If you’re editing map with pre-existing placemarks, routes, and Beacons, please note that it’s very easy to change the scale of a map, distorting placemark, routing, and Beacon locations on the map.
-
 ### Map Editing Workflow
 
 Using the Meridian Maps REST API, a typical workflow for creating a map would look like the following.
@@ -46,7 +44,7 @@ In order to download a map in the Editor, send a GET request to the SVG endpoint
 
 `https://edit.meridianapps.com/api/locations/{Location ID}/maps/{Map ID}/svg`
 
-> You can also download a map using the Editor’s Map Edit interface. If you don’t see the option to download a map, please send an email to maps@meridianapps.com to get that enabled for you.
+> You can also download a map using the Editor’s Map Edit interface.
 
 ### Upload SVG Map Files
 
