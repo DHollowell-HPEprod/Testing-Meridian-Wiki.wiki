@@ -32,9 +32,9 @@ Below is a list of all the examples that can be found at the link above
 
 **Overlay: Polyline** - A demo showing how to draw a polyline.
 
-**Overlay: Point & Polygon by Lat/Lng **- A demo showing how to create an annotation point or draw a polygon using a real world latitude and longitude.
+**Overlay: Point & Polygon by Lat/Lng**- A demo showing how to create an annotation point or draw a polygon using a real world latitude and longitude.
 
-**Overlay: Point X/Y to by Lat/Lng conversion **- A demo showing how to get a latitude and longitude from a screen X/Y.
+**Overlay: Point X/Y to by Lat/Lng conversion**- A demo showing how to get a latitude and longitude from a screen X/Y.
 
 **Annotation: Point** - A demo showing how to draw a point annotation.
 
@@ -58,7 +58,7 @@ Below is a list of all the examples that can be found at the link above
 
 **Hide Search** - A demo showing how to hide the Search menu icon.
 
-**Hide Floors **- A demo showing how to hide the Floor menu icon.
+**Hide Floors**- A demo showing how to hide the Floor menu icon.
 
 **Restricted Pan/Zoom** - A demo showing how to prevent unwanted pan and zoom gestures.
 
@@ -72,7 +72,7 @@ Below is a list of all the examples that can be found at the link above
 
 **Directions Overview (single floor)** - A simple demo showing how to use \`api.getDirections()\` to display a route.
 
-**Directions Overview (multiple floors) **- A demo showing how to use`api.getDirections()`to display a route that navigates across multiple floors. To submit feedback please visit:[https://forms.gle/amwwJ8FsQebNCNzz5](https://forms.gle/amwwJ8FsQebNCNzz5)
+**Directions Overview (multiple floors)**- A demo showing how to use`api.getDirections()`to display a route that navigates across multiple floors.
 
 **api.openStream()** - A demo showing how to use api.openStream().
 
