@@ -298,15 +298,4 @@ This guide provides the fundamental components necessary to configure the infras
 
 The beacons management IoT profile is required for both beacons management and asset tracking because it reports beacon and tag information such as hardware type, battery level, MAC address, uuid/major/minor, RSSI, firmware, etc. to Meridian.  Whereas asset tracking IoT profile only reports tag telemetry data to Meridian.  So, whether you are doing beacon management or asset tracking, you MUST have the beacon management transport profile configured.
 
-If the system does not work as expected after completing all the steps described about, you may contact us at [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com"). \
-\
-
-### Contacting Support
-
-Table 1:  *Contact Support*
-
-|  |  |
-|----|----|
-| Main Site | [Meridian Documentation](Home) |
-| Meridian Support | [asp.arubanetworks.com](https://asp.arubanetworks.com "mailto:support@meridianapps.com") |
-| Airheads Social Forum and Knowledge Base | [community.arubanetworks.com](https://community.arubanetworks.com/ "https://community.arubanetworks.com/") |
+If the system does not work as expected after completing all the steps described about, please reach out to your account manager or contact us via the [network support portal](https://networkingsupport.hpe.com/).
