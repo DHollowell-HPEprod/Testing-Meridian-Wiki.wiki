@@ -219,5 +219,4 @@ This configuration guide provides the fundamental components necessary to config
 Contacting Support
 
 Main Site - [meridianapps.com](https://meridianapps.com/ "https://meridianapps.com/")\
-Meridian Support email - developers@meridianapps.com\
-Airheads Social Forum and Knowledge Base - [community.arubanetworks.com](https://community.arubanetworks.com/ "https://community.arubanetworks.com/")
+Network Support Portal - [https://networkingsupport.hpe.com/](https://networkingsupport.hpe.com/)
