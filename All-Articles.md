@@ -197,7 +197,6 @@ A–Z index of every article. [Back to Home](Home)
 
 - [Updating Beacons for Use with Beacons Management](Updating-Beacons-for-Use-with-Beacons-Management)
 - [User Permissions](User-Permissions)
-- [Using Ekahau for BLE Planning](Using-Ekahau-for-BLE-Planning)
 - [Using Fine Time Measurement (FTM) Beta](Using-Fine-Time-Measurement-FTM)
 - [Using Meridian Editor Keys (Android)](Using-Meridian-Editor-Keys-Android)
 - [Using Meridian Editor Keys (iOS)](Using-Meridian-Editor-Keys-iOS)
