@@ -3074,7 +3074,7 @@ Fixed: There was a bug preventing users from renaming a location.
 - Improved: Beacons management logging.
 - Improved: Reports caching to speed up load times.
 - Improved: Require organization when creating a new location.
-- Improved: Sidebar navigation organization. [(Details)](editor_newnav)
+- Improved: Sidebar navigation organization.
 - Removed: Google account login support.
 - Removed: Support for a legacy feature.
 
