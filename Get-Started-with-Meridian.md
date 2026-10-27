@@ -20,7 +20,7 @@ Once you have a Meridian Editor account, you have access to everything you’ll 
 
 Before you can use Meridian’s location services, you’ll need at least one map for your location in the Meridian Editor. To do this, send us a map image file for each map you want in your Meridian-powered app. The Meridian Maps team will convert your map file into a format that works well in both the Meridian Editor and your Meridian-powered app.
 
-> Please send your map as a **high resolution** PNG, PDF, or JPEG image file to **maps@meridianapps.com**.
+> Please send your map as a **high resolution** PNG, PDF, or JPEG image file to your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 > Only **one** map is granted for each Proof of Concept (POC) or Not for Resale (NFR) kit. If you need to order more map conversions (SKU = PS-MER-MAP), please contact your HPE Aruba sales manager.
 
