@@ -1,6 +1,6 @@
 # AOS 8.7.x, 8.8.x, 8.9.x, 8.10.x Meridian Beacons Management and Asset Tracking Configuration Guide
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5aba9da0042863794fbeaa56/file-Ouy8g1R47Y.jpg)
+![](assets/helpscout-4fbeaa56-file-Ouy8g1R47Y.jpg)
 
 ## Overview
 

@@ -1,6 +1,6 @@
 # AOS 6.5.4.x Meridian Beacons Management and Asset Tracking Configuration Guide
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5aba9da0042863794fbeaa56/file-Ouy8g1R47Y.jpg)
+![](assets/helpscout-4fbeaa56-file-Ouy8g1R47Y.jpg)
 
 AOS Release Streams End of Life
 
@@ -219,7 +219,7 @@ Configuring the AP system profile for Beacons Management is required prior to co
 
 #### Add the DigiCert Root Certificate to the Aruba Controller
 
-A rootCA certificate is required on the controller when connecting the the tags server. The root CA certificate for Meridian is can be downloaded from [here](https://cacerts.digicert.com/DigiCertGlobalRootCA.crt.pem "https://www.dropbox.com/s/4t6q8q6y5txhn5o/DigiCertGlobalRootCA.crt?dl=0").
+A rootCA certificate is required on the controller when connecting the the tags server. The root CA certificate for Meridian is can be downloaded from [here](https://cacerts.digicert.com/DigiCertGlobalRootCA.crt.pem).
 
 To add the certificate to the Mobility Controller, navigate to  ***Configuration \> System \> Certificates \> Import Certificates, ***and click on the "+" button:
 

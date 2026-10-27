@@ -203,7 +203,7 @@ The following are two prerequisites must be done before configuring the Asset Tr
 To add the certificate to the Virtual Controller,
 
 1.  Navigate to  ***Maintenance \> Certificates*** and click on **Upload New Certificate.**
-2.  Download and add the DigiCert Root Certificate.  The root CA certificate for Meridian is can be downloaded from [here](https://cacerts.digicert.com/DigiCertGlobalRootCA.crt.pem "https://www.dropbox.com/s/4t6q8q6y5txhn5o/DigiCertGlobalRootCA.crt?dl=0").
+2.  Download and add the DigiCert Root Certificate.  The root CA certificate for Meridian is can be downloaded from [here](https://cacerts.digicert.com/DigiCertGlobalRootCA.crt.pem).
     - Browse for the certificate file and upload it
     - Certificate type: **CA**
     - Certificate format: **X509 (.pem .cer or .crt)**

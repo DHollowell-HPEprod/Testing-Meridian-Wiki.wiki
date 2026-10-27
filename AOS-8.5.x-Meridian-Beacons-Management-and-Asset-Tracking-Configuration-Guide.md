@@ -1,6 +1,6 @@
 # AOS 8.5.x Meridian Beacons Management and Asset Tracking Configuration Guide
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5aba9da0042863794fbeaa56/file-Ouy8g1R47Y.jpg)
+![](assets/helpscout-4fbeaa56-file-Ouy8g1R47Y.jpg)
 
 ## Overview
 
@@ -276,7 +276,7 @@ Configuring the IoT Transport Profile for Beacons Management is required prior t
 
 #### Add the DigiCert Root Certificate to the Aruba Controller
 
-Before starting on the configurations for asset tracking, add the DigiCert Root Certificate to your controller.  A rootCA certificate is required on the controller when connecting the the tags server. It must be installed so Asset Tracking will work.  The root CA certificate for Meridian is can be downloaded from [here](https://cacerts.digicert.com/DigiCertGlobalRootCA.crt.pem "https://www.dropbox.com/s/4t6q8q6y5txhn5o/DigiCertGlobalRootCA.crt?dl=0").
+Before starting on the configurations for asset tracking, add the DigiCert Root Certificate to your controller.  A rootCA certificate is required on the controller when connecting the the tags server. It must be installed so Asset Tracking will work.  The root CA certificate for Meridian is can be downloaded from [here](https://cacerts.digicert.com/DigiCertGlobalRootCA.crt.pem).
 
 To add the certificate to the Mobility Controller, navigate to  ***Configuration \> System \> Certificates \> Import Certificates, ***and click on the "+" button:
 

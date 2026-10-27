@@ -6,17 +6,17 @@ This article describes best practices for optimizing blue dot location accuracy 
 
 BLE Beacons are the key to making a mobile app location aware.  An app that is not location aware will not know its position on a map and will require the user to specify their starting point when requesting directions to a destination.  This is often known as static wayfinding, as opposed to dynamic wayfinding for an app that is location aware.  By placing BLE beacons in the environment, the mobile app can use those beacons to accurately show the user's location on a map and assist with turn-by-turn directions to a specified destination.  A location aware app can also share its location with other trusted users.
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5d4c9d4404286336bb0dc099/file-D5IiYUxhCF.png)When developing a Location Beacon deployment plan, the most important factor is the accuracy and responsiveness of the blue dot. The goal of the Location Beacon deployment plan is to help you deploy your Beacons to get the most accurate blue dot accuracy throughout your location.  
+![](assets/helpscout-bb0dc099-file-D5IiYUxhCF.png)When developing a Location Beacon deployment plan, the most important factor is the accuracy and responsiveness of the blue dot. The goal of the Location Beacon deployment plan is to help you deploy your Beacons to get the most accurate blue dot accuracy throughout your location.  
 
 Adding a beacon to your map is quite simple.   A beacon can be placed on a map using the Meridian Manager app.  The Meridian Manager app is readily available for download from the Apple Store and the Android Play Store. To place a beacon, start by tap-and-hold on the desired location on the map.  This will launch a wizard to walk you though the process of placing the beacon.  After the beacon is placed on the map, you will immediately see a blue dot on the map.
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5d4ca8f42c7d3a036965d21a/file-r6A2oiXTeb.png)
+![](assets/helpscout-6965d21a-file-r6A2oiXTeb.png)
 
 Now let's take a look at how an BLE beacon affects the accuracy of the blue dot.
 
 In the illustration below, the user is standing at the position marked with an X.  Let's see what happens as beacons are added the the map.
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5d4c9d652c7d3a036965d19c/file-Y8gU2pKu3J.png)
+![](assets/helpscout-6965d19c-file-Y8gU2pKu3J.png)
 
 - 0 beacon, no blue dot.  
 - 1 beacon, blue dot next to the beacon, but it does not accurately represent the user's position.
@@ -51,7 +51,7 @@ The following factors should be considered when determining the placement of Bea
 
 For a location accuracy of 3-5 meters (approx. 6-15 feet) and latency of 3-5 seconds, make sure that Beacons are placed no more than 10 meters (approx. 30 feet) apart and no more than 5 meters off the ground. Closer Beacon placement provides the best indoor positioning experience by improving accuracy and reducing blue dot jumpiness. To assist with beacon placement on the map, the Meridian Manager app has made provisions to include a 10 meter grid to use as a guide.   Follow these steps to make the 10m grid lines visible:
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5d4ca70404286336bb0dc10f/file-GaROSiir1N.png)
+![](assets/helpscout-bb0dc10f-file-GaROSiir1N.png)
 
 **The best distance between placed Beacons may vary based on factors such as the deployment model, variations in ceiling height, reflective vs. non- reflective environments, etc.**
 
@@ -245,7 +245,7 @@ Stadiums have been the most challenging venue when it comes to Beacon placement.
 - limited locations for Beacons placement.
 - strict aesthetic requirements.
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5939d8542c7d3a0747cdc5d6/images/5b31396f2c7d3a0fa9a36bce/image.png)
+![](assets/helpscout-a9a36bce-image.png)
 
 *FIGURE 11: A stadium has wide-open areas with direct line of sight to multiple levels. Minimize Beacon signal bleed through and line of sight to avoid floor hopping.*
 
