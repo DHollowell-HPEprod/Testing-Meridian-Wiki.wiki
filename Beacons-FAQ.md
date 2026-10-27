@@ -102,17 +102,11 @@ For more information on using mounting brackets to improve the ease of replacing
 
 Beacons should be placed about every 30 feet or so. If a Beacon is placed on a wall, it should be placed high enough that people can’t easily take them.
 
-#### USB Beacons
-
-![](assets/360052628794.png)
-
-USB Beacons plug into Aruba Wi-Fi access points (APs). If possible, make sure that the USB Beacons face out. The Bluetooth signal can be diminished if the USB Beacon is placed between the AP and a wall or ceiling.
-
 ### Can I move all of my Beacons from one Editor location to another?
 
 Yes. If you have a small number of Beacons, you can use the Meridian Manager app to remove each Beacon from one location and then then deploy them to another.
 
-If you have a large number of Beacons to migrate to another location, please email us at: [customers@meridianapps.com](mailto://customers@meridianapps.com).
+If you have a large number of Beacons to migrate to another location, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 > Please note that our bulk Beacons migration process requires the Beacons are moving to a location within the same organization.
 
