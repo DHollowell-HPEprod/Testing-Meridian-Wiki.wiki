@@ -5,10 +5,10 @@ This article covers the broad steps you’ll need to complete to get a map image
 ### Map Prerequisites
 
 - A Maps subscription. (Go here to read more about [Meridian Maps](Maps).)
-- A Meridian Editor account. (Email <customers@meridianapps.com> if you’re having trouble accessing the Meridian Editor.)
+- A Meridian Editor account
 - At least one high resolution map image. (Go here to read about Meridian [Map Creation](Map-Creation).)
 
-If you’re lacking one of the prerequisites, [please contact Meridian for help](mailto:customers@meridianapps.com).
+If you’re lacking one of the prerequisites, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 ### 1. Add a Building
 
@@ -31,13 +31,12 @@ Before preparing map images for use with Meridian, it’s worth considering how 
 - Are there areas of the map that will be inaccessible for your end users? Please mark those on your map image.
 - Would you like to color code different areas of your map image? Please indicate those colors on your map image.
 - Make sure your map images are high resolution images in a PNG, PDF, or JPEG image format.
-- If you have any questions about your map images, please do email Meridian at <maps@meridianapps.com>.
 
 ### 4. Send Your Map Image to the Meridian Maps Team
 
 You’re now ready to send your map images to the Meridian Maps team.
 
-- Please send your map as a **high resolution** PNG, PDF, or JPEG image file to <maps@meridianapps.com>.
+- Please send your map as a **high resolution** PNG, PDF, or JPEG image file to your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/)
 
 ![](assets/360053532593-meridian_ids_floor.png)
 
