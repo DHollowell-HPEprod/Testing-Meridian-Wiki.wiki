@@ -88,4 +88,4 @@ The red circles represent areas where APs should be place to increase the tag tr
 
 The mobile app relies on the the ABs placed in the environment to listen for the tag and report that data to Meridian server.  It seems like you should be able to deploy APs anywhere and let the app figure it out, but the Meridian server does not a have a spatial awareness to track the tags outside of the AP perimeter.  To ensure the best tag tracking, it is critical that the APs are deployed in the locations as described above. 
 
-If the system does not work as expected after completing all the steps described above, you may contact us as [https://asp.arubanetworks.com/](https://asp.arubanetworks.com/ "mailto:support@meridianapps.com").
+If the system does not work as expected after completing all the steps described above, please contact your account manager or reach out via the [network support portal](https://networkingsupport.hpe.com/).
